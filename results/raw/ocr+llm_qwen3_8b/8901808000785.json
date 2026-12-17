@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 393.0,
+  "protein_g": 23.3,
+  "carbohydrate_g": 49.8,
+  "total_sugars_g": 0.0,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 11.2,
+  "saturated_fat_g": 6.8,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 393.0,
+  "energy_unit": "kcal",
+  "protein_g": 23.3,
+  "carbohydrate_g": 49.8,
+  "total_sugars_g": 0.0,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 11.2,
+  "saturated_fat_g": 6.8,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": null,
+  "cholesterol_mg": 0.0,
+  "_ocr": "•NUTRITIONAL INFORMATION\n(Per 100 g of the product)\nEnergy (kcal) | 393.0\nCarbohydrates (g) | 49.8\nTotal Sugar (g) | 0.0\nAdded Sugar (g) | 0.0\nProtein (g) | 23.3\nTotal Fat (g) | 11.2\nSaturated Fat (g)- ^ NMT | 6.8\nTrans Fat (g)- ^NMT 0.0\nCholesterol (mg) | 0.0\nSodium (mg)\n*Approximate values\n^Not More Than"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.91,
+ "error": null
+}

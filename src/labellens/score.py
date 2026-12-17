@@ -88,7 +88,9 @@ def sanity_checks(n: Nutrition) -> list[str]:
         if n.energy_kcal is not None:
             atwater = 4 * n.protein_g + 4 * n.carbohydrate_g + 9 * n.total_fat_g
             if atwater > 40 and abs(atwater - n.energy_kcal) / atwater > 0.2:
-                warn.append(f"energy {n.energy_kcal:.0f} kcal differs from 4·P + 4·C + 9·F = {atwater:.0f} kcal by over 20%")
+                warn.append(
+                    f"energy {n.energy_kcal:.0f} kcal differs from 4·P + 4·C + 9·F = {atwater:.0f} kcal by over 20%"
+                )
     if n.total_sugars_g is not None and n.carbohydrate_g is not None and n.total_sugars_g > n.carbohydrate_g + 0.5:
         warn.append("sugars are higher than total carbohydrate")
     if n.saturated_fat_g is not None and n.total_fat_g is not None and n.saturated_fat_g > n.total_fat_g + 0.2:

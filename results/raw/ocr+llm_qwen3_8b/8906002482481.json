@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 2399.5,
+  "protein_g": 39.0,
+  "carbohydrate_g": null,
+  "total_sugars_g": 275.0,
+  "added_sugars_g": 102.0,
+  "total_fat_g": 116.5,
+  "saturated_fat_g": 49.5,
+  "trans_fat_g": 0.5,
+  "fiber_g": null,
+  "sodium_mg": 1220.0,
+  "cholesterol_mg": 26.0
+ },
+ "basis": "serving",
+ "serving_size_g": 20.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "serving",
+  "serving_size_g": 20,
+  "energy": 479.9,
+  "energy_unit": "kcal",
+  "protein_g": 7.8,
+  "carbohydrate_g": null,
+  "total_sugars_g": 55,
+  "added_sugars_g": 20.4,
+  "total_fat_g": 23.3,
+  "saturated_fat_g": 9.9,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": 244,
+  "salt_g": null,
+  "cholesterol_mg": 5.2,
+  "_ocr": "404936 | Sekving Size (g) . | 20\nEnergy (kcal) | 479.9 | 4.8*\nProtein (g) | 7.8\nCarbohydrate (g)\nTotal sugars (g) | 55\nAdded sugars (g) | 20.4*\nTotal Fat (g) | 23.3\nSaturacGo ruil6l | 9.9\n9*\nTrans Fat (g) | 0.1 | 1*\nCholesterol (mg) | 5.2\nSodium (mg) | 244 | 2.4*\n*Reference Intake of an average adult (2000 kcal)\nApprox, no, of serves in the pack: 1.1"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.89,
+ "error": null
+}

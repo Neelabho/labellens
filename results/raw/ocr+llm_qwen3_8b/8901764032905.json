@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 40.0,
+  "protein_g": null,
+  "carbohydrate_g": 10.0,
+  "total_sugars_g": 9.0,
+  "added_sugars_g": 8.0,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100ml",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100ml",
+  "serving_size_g": null,
+  "energy": 40,
+  "energy_unit": "kcal",
+  "protein_g": null,
+  "carbohydrate_g": 10,
+  "total_sugars_g": 9,
+  "added_sugars_g": 8,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "NUTRITION INFORMATION (APPROXIMATE VALUES)\nSERVING = 200 ml: 11.3 SERVINGS IN THIS PACK\n%RDA*\nPER 100ml | PER SERVE\nENERGY | 40 kcal\nİ CARBOHYDRATE | 10 g\nTOTAL SUGARS | 9 | 8 | *BASED ON 2000 kcal DIET | -ADDED SUGARS | .8 | 39.2%\nTOTAL FAT | 0%\nPROTEIN\nSODIUM | 1.4%\nCONTAIN NON-CALORIC SWEETENER)\nCHIS CONTAINS STEVIOL GLYCOSIDES\nNET QUANTITY:\n2.20 L"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.4,
+ "error": null
+}

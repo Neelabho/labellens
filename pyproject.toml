@@ -32,6 +32,12 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["B008"]  # FastAPI's File()/Form() defaults
+
+[tool.ruff.lint.per-file-ignores]
+"src/labellens/extract.py" = ["E501"]  # prompt text
+"src/labellens/bench.py" = ["E501"]
+"src/labellens/score.py" = ["E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

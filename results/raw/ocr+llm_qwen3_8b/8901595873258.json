@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 61.0,
+  "protein_g": 2.0,
+  "carbohydrate_g": 11.9,
+  "total_sugars_g": 2.6,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 0.7,
+  "saturated_fat_g": 0.4,
+  "trans_fat_g": 0.0,
+  "fiber_g": 2.2,
+  "sodium_mg": 3686.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": 20.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 20,
+  "energy": 61,
+  "energy_unit": "kcal",
+  "protein_g": 2,
+  "carbohydrate_g": 11.9,
+  "total_sugars_g": 2.6,
+  "added_sugars_g": 0,
+  "total_fat_g": 0.7,
+  "saturated_fat_g": 0.4,
+  "trans_fat_g": 0,
+  "fiber_g": 2.2,
+  "sodium_mg": 3686,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "NUTRITIONAL INFORMATION (Approximate Values)\nServing Size 20 g, Servings per Pack 10,\nAmount per 100g, %RDA per Serve:\nEnergy (kcal) 61, 0.6%; Protein (g) 2;\nCarbohydrate (g) 11.9; Dietary Fibre (g)\n2.2; Total Sugars (g) 2.6; Added Sugars | (g) 0, 0%; Total Fat (g) 0.7,0.2%; | Saturated Fat (g) 0.4, 0.3%; Trans Fat\nNCRENIENTC. Cinoo | (g) 0,0% Sodium (mg) 3686, 36.9%"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.81,
+ "error": null
+}

@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: macos-latest  # Apple Vision OCR is macOS-only
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
+      - run: uv sync --locked
+      - name: Lint
+        run: uv run ruff check . && uv run ruff format --check .
+      - name: Tests (no model server needed)
+        run: uv run pytest -q
+      - name: Re-score cached model outputs against the gold set
+        run: uv run labellens bench ocr+rules vlm:gemma3:4b ocr+llm:qwen3:8b cascade

@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 86.0,
+  "protein_g": 1.5,
+  "carbohydrate_g": 9.6,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 3.4,
+  "saturated_fat_g": 0.4,
+  "trans_fat_g": null,
+  "fiber_g": 1.6,
+  "sodium_mg": 1360.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 86,
+  "energy_unit": "kcal",
+  "protein_g": 1.5,
+  "carbohydrate_g": 9.6,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 3.4,
+  "saturated_fat_g": 0.4,
+  "trans_fat_g": null,
+  "fiber_g": 1.6,
+  "sodium_mg": null,
+  "salt_g": 3.4,
+  "cholesterol_mg": null,
+  "_ocr": "STORE in a cool dry place. Once opened keep refrigerated and consume within | 3 days. Do not consume if the pouch has leaked or swollen. | vel\nau\nNutritional information / Informazioni nutrizionali / Nährwert- | FR\nangaben / Informations nutritionnelles / Voedingswaarde | per 100g | CC\nEnergy / Energia / Brennwert / Énergie / Energi. ....... | 359kJ | pl\n86kcal | CI\nFat/ Grassi / Fett / Matières grasses / Vet ... | 3.4g\nlof which saturates / di cui acidi grassi saturi /\ndavon gesättigte Fettsäuren / dont acides gras\nsaturés / waarvan verzadigde vetzuren)..... | 0.4 g\nGarohydrate / Carboidrati / Kohlenhydrate /\n(of which sugars / di cui zuccheri / davon Zucker / | Glucides/ Koolhydraten ....... | 9.6 g\nFibre / Fibre / Ballaststoffe / Fibres alimentaires / Vezels | dont sucres/ waarvan suikers) **** | 1.6g\nProtein/Proteine / Eiweiß / Protéines / Eiwit | 1.5g\nSak/ Sale / Salz | Sel | Zout • | 3.4g\nINGREDIENTI: Acqua, Cipolla (15%), Pomodoro (11%), Lenticchie Rosse (4,7%),"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.89,
+ "error": null
+}

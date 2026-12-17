@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": null,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 14.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100ml",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100ml",
+  "serving_size_g": null,
+  "energy": null,
+  "energy_unit": "kcal",
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 14,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "NATURAL MINERAL\nWATER\nBom of a precious artesian aquifer, Vedica\nNatural Mountain water is bottled at a pristine\nsource nestled in the snowy peaks of the\nHimalayas. This water is rich in minerals with a\ndistinct sweet taste, and a pH value between\n7.3 to 7.9, making it naturally alkaline.\nTYPICAL COMPOSITION: mg/l*\npH 7.3 to 7.9| Dissolved Selids at 180° C:225ppm\nChlorides | 13 | Magnesium | 13\nSulphates | 19 | Fluoride | 0.2\nSodium | 14 | Bicarbonate | 201\nCalcium | 47 | *As per BIS Approved Lab\nBOTTLED AT COLIDCE DV."
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.36,
+ "error": null
+}

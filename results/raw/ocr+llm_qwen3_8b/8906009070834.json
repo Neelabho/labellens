@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 6.05,
+  "protein_g": null,
+  "carbohydrate_g": 55.462,
+  "total_sugars_g": 20.672,
+  "added_sugars_g": 19.244,
+  "total_fat_g": 8.067,
+  "saturated_fat_g": 11.092,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 163.866,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "serving",
+ "serving_size_g": 119.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "serving",
+  "serving_size_g": 119,
+  "energy": 7.2,
+  "energy_unit": "kcal",
+  "protein_g": null,
+  "carbohydrate_g": 66,
+  "total_sugars_g": 24.6,
+  "added_sugars_g": 22.9,
+  "total_fat_g": 9.6,
+  "saturated_fat_g": 13.2,
+  "trans_fat_g": 0,
+  "fiber_g": null,
+  "sodium_mg": 195,
+  "salt_g": null,
+  "cholesterol_mg": 0,
+  "_ocr": "119 g.Trans Fat 0 g, Cholesterol 0 mg, Carbohydrate 66 g, Total Sugars 24.6 g, Added Sugars 22.9 g, Sodium 195 mg.\nDA per Serving: Energy 7.2, Total Fat 9.6, Saturated Fat 13.2, Trans Fat 0, Added Sugars 13.8, Sodium 2.9.\nocnate values. ^%Calculated based on reference daily energy intake value of 2000 kcal.\ndients: Refined Wheat Flour (Maida), Sugar, Edible Vegetable Oil (Palm), Milk Solids, Dry Nuts (1%) (Almond and Cashew),"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.87,
+ "error": null
+}

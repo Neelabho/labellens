@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 61.8,
+  "protein_g": 3.5,
+  "carbohydrate_g": 5.2,
+  "total_sugars_g": 5.2,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 3.0,
+  "saturated_fat_g": 1.9,
+  "trans_fat_g": 0.05,
+  "fiber_g": null,
+  "sodium_mg": 45.0,
+  "cholesterol_mg": 12.0
+ },
+ "basis": "100g",
+ "serving_size_g": 100.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 100,
+  "energy": 61.8,
+  "energy_unit": "kcal",
+  "protein_g": 3.5,
+  "carbohydrate_g": 5.2,
+  "total_sugars_g": 5.2,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 3.0,
+  "saturated_fat_g": 1.9,
+  "trans_fat_g": 0.05,
+  "fiber_g": null,
+  "sodium_mg": 45.0,
+  "salt_g": null,
+  "cholesterol_mg": 12.0,
+  "_ocr": "Net Quantity 1 kg\nIngredients: Pasteurized Toned Milk & Active Lactic Culture.\nAllergen Information: Contains Milk.\nNUTRITIONAL INFORMATION (Approx)\n10 servings per pack\nServing size 100g\nAMOUNT PER 100g* | % RDA\"\nEnergy (kcal) | 61.8 | 3.1%\n® | Protein (g) | 3.5 | -\nCarbohydrate (g) | 5.2 | - | &Mist | Total Sugars (g) | 5.2\nAdded Sugars (g) | 0.0 | 0.0%\nTotal Fat (g) | 3.0 | 4.5% | 303077 | Saturated Fat (g) | < 1.9 | 8.6%\nTrans Fat (g) | < 0.05 | 2.5%\nCholesterol (mg) | 12.0\nSodium (mg) | 45.0 | 2.3% | 19040831 | Calcium (mg) | 154.0\n*Recommended Distary Allowance (RDA) per serve | is calculated on the basis of 2000 kcal energy for\n*Average values. | an average adult. | 00\nFOR FEEDBACK /QUERIES CONTACT OUR | CUSTOMER CARE EXECUTIVE TOLL FREE\nNO.1800-419-9000 OR CONTACT\nAT MFD & MARKETED BY ADDRESS\nWrite to us: customercare@milkymist.com | Cane of Packaging, Date of Expiry, | a of al Taxes)- See at Top Lid | Visit us at: www.milkymist.com\nat found puifed or leaked. | PP | TY CLEA\nEP YOL"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 4.52,
+ "error": null
+}

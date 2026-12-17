@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 354.2,
+  "protein_g": 8.8,
+  "carbohydrate_g": 17.0,
+  "total_sugars_g": 0.4,
+  "added_sugars_g": null,
+  "total_fat_g": 1.4,
+  "saturated_fat_g": 0.2,
+  "trans_fat_g": null,
+  "fiber_g": 3.4,
+  "sodium_mg": 4.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 1482,
+  "energy_unit": "kJ",
+  "protein_g": 8.8,
+  "carbohydrate_g": 17.0,
+  "total_sugars_g": 0.4,
+  "added_sugars_g": null,
+  "total_fat_g": 1.4,
+  "saturated_fat_g": 0.2,
+  "trans_fat_g": null,
+  "fiber_g": 3.4,
+  "sodium_mg": 4.0,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "Per 100g Per 60g\nEnergy (kJ) | 1482 | 889\nEnergy | (kcal) | 354 | 212\nTotal fat | 1.4g | 0.8g\n(of which saturates) | 0.2g | 0.1g\nCarbohydrate | 17.0g | 46.2g\n(of which sugars) | 0.4g | 0.2g\nDietary fibre | 3.4g | 2.0g\nProtein | 8.8g | 5.3g\nOryzanol | 17.2mg | 10.3mg | Sodium | 4.0mg | 2.4mg"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.96,
+ "error": null
+}

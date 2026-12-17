@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 900.0,
+  "protein_g": 0.0,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 100.0,
+  "saturated_fat_g": 91.0,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 900,
+  "energy_unit": "kcal",
+  "protein_g": 0,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 100,
+  "saturated_fat_g": 91,
+  "trans_fat_g": 0,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": null,
+  "cholesterol_mg": 0,
+  "_ocr": "M | Ingredient : Coconut Oil\nNutrtion Information=\n100g of product provides approx.\nEnergy (kcal) | 900\nProtem (g) | 0\nCarbohydrate (P)\nTotal fat (g) | 100\n(Saturated fathy acid (g) | 91\nTrans fatty acid (g) | 0\nCholesterol (mg) | 0\nContains trans talhy acie contest not nore\nthan (\" percent by wrnight and saburated\npercent by weight. *Below detection tm | any aoe contert net move an si\nof 0.1% *Soute ICMRAEA\nNtrfie Value of Iodian Foots\nIssal\nSL 10012041000012"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.58,
+ "error": null
+}

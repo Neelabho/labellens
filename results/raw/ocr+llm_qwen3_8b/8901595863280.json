@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 176.0,
+  "protein_g": 2.2,
+  "carbohydrate_g": 16.7,
+  "total_sugars_g": 8.0,
+  "added_sugars_g": 7.6,
+  "total_fat_g": 11.2,
+  "saturated_fat_g": 3.8,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 2260.0,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": 15.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 15,
+  "energy": 176,
+  "energy_unit": "kcal",
+  "protein_g": 2.2,
+  "carbohydrate_g": 16.7,
+  "total_sugars_g": 8.0,
+  "added_sugars_g": 7.6,
+  "total_fat_g": 11.2,
+  "saturated_fat_g": 3.8,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 2260,
+  "salt_g": null,
+  "cholesterol_mg": 0.0,
+  "_ocr": "Nutritional Information*\nServing size 15g\nServings per Package 40\nPer | **% RDA\n100g | per serve\nEnergy (kcal) | 176 | 1.3\nProtein (g) | 2.2\nCarbohydrate (g) | 16.7\nTotal Sugars (g) | 8.0\nAdded Sugars (g) | 7.6 | 2.3\nTotal Fat (g)) | 11.2 | 2.5\nSaturated Fat (g) | 3.8 | 2.6\nTrans Fat (g) | 0.0 | 0.0\nCholesterol (mg) | 0.0\nSodium (mg) | 2260 | 17.0\n**Based on 2000 Kcal diet recommended | *Approximate values\nfor Adult\nncccret.com"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 4.21,
+ "error": null
+}

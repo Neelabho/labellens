@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 502.2,
+  "protein_g": 0.5,
+  "carbohydrate_g": 8.6,
+  "total_sugars_g": 7.3,
+  "added_sugars_g": 5.4,
+  "total_fat_g": 51.8,
+  "saturated_fat_g": 9.2,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 710.5,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": 15.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 15,
+  "energy": 502.2,
+  "energy_unit": "kcal",
+  "protein_g": 0.5,
+  "carbohydrate_g": 8.6,
+  "total_sugars_g": 7.3,
+  "added_sugars_g": 5.4,
+  "total_fat_g": 51.8,
+  "saturated_fat_g": 9.2,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 710.5,
+  "salt_g": null,
+  "cholesterol_mg": 0.0,
+  "_ocr": "arares esrenhn tse ar Mi Solidis, lodisedSat, 1,\nSaiens asitr 1, ) N 42), Acidity Regulators (IN\nhenaives (INS211, INS202), Antioxidant (INS\nServe Size- 15g | Pack contains 16 (approx.) s\nNutritional | Per | Per | *%\nInformation | 100g | Serve | Per\nEnergy (kcal) | 502.2 | 75.3 | 3.\nProtein (g) | 0.5 | 0.1j | 0.\nCarbohydrate (g) | 8.6 | 1.3\n-Total Sugars (g) | 7.3 | 1.1\n-Added Sugars (g) | 5.4 | 0.8 | 1.\n-Total Fat (g) | 51.8 | 7.8 11.\n-Saturated Fat (g) | 9.2 | 1.4 | 6.\n-Trans Fat (g) | 0.0 | 0.0 | 0.\n-Cholesterol (mg) | 0.0 | 0.0\nSodium (mg) | 710.5 | 106.6 | 5.\n04941 | ^Per Serve Recommended Dietary Allowa\nЗЛBALNLГДCDОTTLS2 LOLME TUCИNERE AETHE DACUДENGI | (RDA) basis 2000 kcal energy"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 4.28,
+ "error": null
+}

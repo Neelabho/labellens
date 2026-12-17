@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 383.6,
+  "protein_g": 726.0,
+  "carbohydrate_g": null,
+  "total_sugars_g": 4.5,
+  "added_sugars_g": 32.0,
+  "total_fat_g": 5.5,
+  "saturated_fat_g": 1.2,
+  "trans_fat_g": null,
+  "fiber_g": 12.0,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 383.6,
+  "energy_unit": "kcal",
+  "protein_g": 726,
+  "carbohydrate_g": null,
+  "total_sugars_g": 4.5,
+  "added_sugars_g": 32,
+  "total_fat_g": 5.5,
+  "saturated_fat_g": 1.2,
+  "trans_fat_g": null,
+  "fiber_g": 12.0,
+  "sodium_mg": null,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "NUTRITIONAL INFORMATION-\nApproinalo vatues\nNUTRIENTS | Por 100g\nЕлегту (kcal) | 383.6\nProten (Q)\nbarboliydrato(n) | 726\noiwhich 10l suTars (9 | 4.5\nol wiich added sugars | 32\nbiotary Fibro AI | 12.0\nSolube bietarylFlbre (g) | 3.9\nInsoluble Didtaryrore | g) | 8.1\nFa(al | 5.5\nSaluraled-all@)I | 1.2\nTranslalla)\nCholesterol(mg)"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.76,
+ "error": null
+}

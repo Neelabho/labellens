@@ -29,10 +29,19 @@ def off_to_nutrition(n: dict) -> Nutrition:
         kcal = n["energy"] / 4.184
     g = lambda k: None if n.get(k) is None else round(n[k], 3)  # noqa: E731
     mg = lambda k: None if n.get(k) is None else round(n[k] * 1000, 2)  # noqa: E731
-    return Nutrition(energy_kcal=None if kcal is None else round(kcal, 1), protein_g=g("proteins"),
-                     carbohydrate_g=g("carbohydrates"), total_sugars_g=g("sugars"), added_sugars_g=g("added-sugars"),
-                     total_fat_g=g("fat"), saturated_fat_g=g("saturated-fat"), trans_fat_g=g("trans-fat"),
-                     fiber_g=g("fiber"), sodium_mg=mg("sodium"), cholesterol_mg=mg("cholesterol"))
+    return Nutrition(
+        energy_kcal=None if kcal is None else round(kcal, 1),
+        protein_g=g("proteins"),
+        carbohydrate_g=g("carbohydrates"),
+        total_sugars_g=g("sugars"),
+        added_sugars_g=g("added-sugars"),
+        total_fat_g=g("fat"),
+        saturated_fat_g=g("saturated-fat"),
+        trans_fat_g=g("trans-fat"),
+        fiber_g=g("fiber"),
+        sodium_mg=mg("sodium"),
+        cholesterol_mg=mg("cholesterol"),
+    )
 
 
 def load_items(limit: int | None = None) -> list[dict]:
@@ -51,6 +60,11 @@ def load_items(limit: int | None = None) -> list[dict]:
 
 
 def extract_cached(method: str, item: dict, refresh: bool = False) -> Extraction:
+    if method == "cascade":  # composed from the cached component runs
+        from .extract import cascade
+
+        first = extract_cached("vlm:gemma3:4b", item, refresh)
+        return cascade(first.model_copy(), lambda: extract_cached("ocr+llm:qwen3:8b", item, refresh).model_copy())
     cache = RESULTS / "raw" / method.replace(":", "_") / f"{item['code']}.json"
     if cache.exists() and not refresh:
         return Extraction.model_validate_json(cache.read_text())
@@ -89,8 +103,11 @@ def evaluate(method: str, items: list[dict], verbose: bool = True) -> dict:
             unflagged_wrong += (not warned) and wrong
         rows.append(row)
         if verbose:
-            print(f"  {method} {it['code']}: {row.get('field_acc', float('nan')):.2f} {ex.seconds:.1f}s"
-                  + (f" ERR {ex.error[:60]}" if ex.error else ""), flush=True)
+            print(
+                f"  {method} {it['code']}: {row.get('field_acc', float('nan')):.2f} {ex.seconds:.1f}s"
+                + (f" ERR {ex.error[:60]}" if ex.error else ""),
+                flush=True,
+            )
     scored = [r for r in rows if "field_acc" in r]
     all_fields = [ok for v in per_field.values() for ok in v]
     return {
@@ -128,14 +145,21 @@ def off_agreement(items: list[dict]) -> dict:
 
 
 def leaderboard_md(results: list[dict]) -> str:
-    lines = ["| method | labels all-correct | field accuracy | energy | sugars | fat | sat. fat | sodium | failures | median s/label |",
-             "|---|---|---|---|---|---|---|---|---|---|"]
+    lines = [
+        "| method | labels all-correct | field accuracy | energy | sugars | fat | sat. fat | sodium | failures | median s/label |",
+        "|---|---|---|---|---|---|---|---|---|---|",
+    ]
     for r in sorted(results, key=lambda r: -r["field_accuracy"]):
         pf = r["per_field"]
-        g = lambda f: f"{100 * pf[f]:.0f}%" if f in pf else "–"  # noqa: E731
-        lines.append(f"| `{r['method']}` | {100 * r['label_accuracy']:.1f}% | {100 * r['field_accuracy']:.1f}% | "
-                     f"{g('energy_kcal')} | {g('total_sugars_g')} | {g('total_fat_g')} | {g('saturated_fat_g')} | "
-                     f"{g('sodium_mg')} | {r['failures']} | {r['median_seconds']:.1f} |")
+
+        def g(f: str, pf: dict = pf) -> str:
+            return f"{100 * pf[f]:.0f}%" if f in pf else "–"
+
+        lines.append(
+            f"| `{r['method']}` | {100 * r['label_accuracy']:.1f}% | {100 * r['field_accuracy']:.1f}% | "
+            f"{g('energy_kcal')} | {g('total_sugars_g')} | {g('total_fat_g')} | {g('saturated_fat_g')} | "
+            f"{g('sodium_mg')} | {r['failures']} | {r['median_seconds']:.1f} |"
+        )
     return "\n".join(lines)
 
 
@@ -149,5 +173,7 @@ def main(methods: list[str], limit: int | None = None) -> None:
     md = leaderboard_md(results)
     (RESULTS / "leaderboard.md").write_text(md + "\n")
     print(md)
-    print(f"\nOpen Food Facts vs its own photo: {100 * off['products_fully_matching']:.1f}% of products match on every "
-          f"field; {100 * off['field_agreement']:.1f}% of fields match ({off['products']} products)")
+    print(
+        f"\nOpen Food Facts vs its own photo: {100 * off['products_fully_matching']:.1f}% of products match on every "
+        f"field; {100 * off['field_agreement']:.1f}% of fields match ({off['products']} products)"
+    )

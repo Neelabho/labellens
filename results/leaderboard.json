@@ -443,6 +443,1338 @@
      "field_acc": 1.0
     }
    ]
+  },
+  {
+   "method": "vlm:gemma3:4b",
+   "labels": 58,
+   "field_accuracy": 0.8436213991769548,
+   "label_accuracy": 0.6379310344827587,
+   "per_field": {
+    "energy_kcal": 0.895,
+    "protein_g": 0.768,
+    "carbohydrate_g": 0.895,
+    "total_sugars_g": 0.855,
+    "added_sugars_g": 0.854,
+    "total_fat_g": 0.891,
+    "saturated_fat_g": 0.842,
+    "trans_fat_g": 0.906,
+    "fiber_g": 0.7,
+    "sodium_mg": 0.755,
+    "cholesterol_mg": 0.846
+   },
+   "failures": 0,
+   "median_seconds": 3.51,
+   "sanity_check": {
+    "caught_wrong": 7,
+    "false_alarms": 0,
+    "missed_wrong": 14
+   },
+   "rows": [
+    {
+     "code": "8901063139329",
+     "error": null,
+     "seconds": 5.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764061257",
+     "error": null,
+     "seconds": 3.21,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8904004402216",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": false,
+     "field_acc": 0.6666666666666666
+    },
+    {
+     "code": "8901764032912",
+     "error": null,
+     "seconds": 3.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491101844",
+     "error": null,
+     "seconds": 3.48,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906010500368",
+     "error": null,
+     "seconds": 3.38,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764012914",
+     "error": null,
+     "seconds": 3.33,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764092206",
+     "error": null,
+     "seconds": 3.41,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491366052",
+     "error": null,
+     "seconds": 3.38,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764082405",
+     "error": null,
+     "seconds": 3.61
+    },
+    {
+     "code": "8901063142015",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901012350010",
+     "error": null,
+     "seconds": 3.4,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491103794",
+     "error": null,
+     "seconds": 3.5,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764032905",
+     "error": null,
+     "seconds": 3.32,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8901719117183",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906009070834",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": false,
+     "field_acc": 0.3333333333333333
+    },
+    {
+     "code": "8904004400731",
+     "error": null,
+     "seconds": 3.54,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906009803777",
+     "error": null,
+     "seconds": 3.67,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901262020039",
+     "error": null,
+     "seconds": 3.6,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906010500764",
+     "error": null,
+     "seconds": 3.66,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901088000451",
+     "error": null,
+     "seconds": 3.44,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906002000494",
+     "error": null,
+     "seconds": 3.39,
+     "all_core_correct": false,
+     "field_acc": 0.9
+    },
+    {
+     "code": "8901030818660",
+     "error": null,
+     "seconds": 3.37,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8904071700024",
+     "error": null,
+     "seconds": 3.49,
+     "all_core_correct": false,
+     "field_acc": 0.875
+    },
+    {
+     "code": "8901071211161",
+     "error": null,
+     "seconds": 3.41,
+     "all_core_correct": false,
+     "field_acc": 0.18181818181818182
+    },
+    {
+     "code": "8901764052910",
+     "error": null,
+     "seconds": 3.27,
+     "all_core_correct": false,
+     "field_acc": 0.7142857142857143
+    },
+    {
+     "code": "8904083303077",
+     "error": null,
+     "seconds": 3.43,
+     "all_core_correct": false,
+     "field_acc": 0.75
+    },
+    {
+     "code": "8908005144632",
+     "error": null,
+     "seconds": 3.53,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901595863280",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901047816178",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": false,
+     "field_acc": 0.75
+    },
+    {
+     "code": "8908010900056",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8902080504060",
+     "error": null,
+     "seconds": 3.17,
+     "all_core_correct": false,
+     "field_acc": 0.8888888888888888
+    },
+    {
+     "code": "8901088068734",
+     "error": null,
+     "seconds": 3.47,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901725100025",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491990219",
+     "error": null,
+     "seconds": 3.6,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901207005527",
+     "error": null,
+     "seconds": 3.43,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764042270",
+     "error": null,
+     "seconds": 3.49,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8901764092305",
+     "error": null,
+     "seconds": 3.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "89006610",
+     "error": null,
+     "seconds": 3.46,
+     "all_core_correct": false,
+     "field_acc": 0.9
+    },
+    {
+     "code": "8901725118938",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901741000019",
+     "error": null,
+     "seconds": 3.71,
+     "all_core_correct": false,
+     "field_acc": 0.1
+    },
+    {
+     "code": "8902579103170",
+     "error": null,
+     "seconds": 3.39,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906017290125",
+     "error": null,
+     "seconds": 3.19
+    },
+    {
+     "code": "8906010500030",
+     "error": null,
+     "seconds": 3.67,
+     "all_core_correct": false,
+     "field_acc": 0.4444444444444444
+    },
+    {
+     "code": "8906090572842",
+     "error": null,
+     "seconds": 3.76,
+     "all_core_correct": false,
+     "field_acc": 0.7272727272727273
+    },
+    {
+     "code": "8901246005373",
+     "error": null,
+     "seconds": 3.47,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906069401210",
+     "error": null,
+     "seconds": 3.83,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901595873258",
+     "error": null,
+     "seconds": 3.57,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901144601004",
+     "error": null,
+     "seconds": 3.77,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8902301820764",
+     "error": null,
+     "seconds": 3.54,
+     "all_core_correct": false,
+     "field_acc": 0.0
+    },
+    {
+     "code": "8901552005074",
+     "error": null,
+     "seconds": 3.65,
+     "all_core_correct": false,
+     "field_acc": 0.6666666666666666
+    },
+    {
+     "code": "8901123005397",
+     "error": null,
+     "seconds": 3.56,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906002482481",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": false,
+     "field_acc": 0.0
+    },
+    {
+     "code": "8901808000785",
+     "error": null,
+     "seconds": 3.61,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901063136465",
+     "error": null,
+     "seconds": 3.72,
+     "all_core_correct": false,
+     "field_acc": 0.2
+    },
+    {
+     "code": "8901491363020",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491435000",
+     "error": null,
+     "seconds": 3.6,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901512144805",
+     "error": null,
+     "seconds": 4.14,
+     "all_core_correct": false,
+     "field_acc": 0.18181818181818182
+    },
+    {
+     "code": "8906006722194",
+     "error": null,
+     "seconds": 3.68,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491001731",
+     "error": null,
+     "seconds": 3.58,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    }
+   ]
+  },
+  {
+   "method": "ocr+llm:qwen3:8b",
+   "labels": 58,
+   "field_accuracy": 0.8148148148148148,
+   "label_accuracy": 0.6379310344827587,
+   "per_field": {
+    "energy_kcal": 0.965,
+    "protein_g": 0.786,
+    "carbohydrate_g": 0.772,
+    "total_sugars_g": 0.8,
+    "added_sugars_g": 0.78,
+    "total_fat_g": 0.8,
+    "saturated_fat_g": 0.763,
+    "trans_fat_g": 0.844,
+    "fiber_g": 0.75,
+    "sodium_mg": 0.837,
+    "cholesterol_mg": 0.808
+   },
+   "failures": 0,
+   "median_seconds": 3.9000000000000004,
+   "sanity_check": {
+    "caught_wrong": 12,
+    "false_alarms": 1,
+    "missed_wrong": 9
+   },
+   "rows": [
+    {
+     "code": "8901063139329",
+     "error": null,
+     "seconds": 6.86,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764061257",
+     "error": null,
+     "seconds": 3.35,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8904004402216",
+     "error": null,
+     "seconds": 3.56,
+     "all_core_correct": false,
+     "field_acc": 0.3333333333333333
+    },
+    {
+     "code": "8901764032912",
+     "error": null,
+     "seconds": 3.28,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491101844",
+     "error": null,
+     "seconds": 3.79,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906010500368",
+     "error": null,
+     "seconds": 3.64,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764012914",
+     "error": null,
+     "seconds": 3.38,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764092206",
+     "error": null,
+     "seconds": 3.49,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491366052",
+     "error": null,
+     "seconds": 3.72,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764082405",
+     "error": null,
+     "seconds": 3.73
+    },
+    {
+     "code": "8901063142015",
+     "error": null,
+     "seconds": 3.93,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901012350010",
+     "error": null,
+     "seconds": 3.41,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491103794",
+     "error": null,
+     "seconds": 4.11,
+     "all_core_correct": false,
+     "field_acc": 0.2727272727272727
+    },
+    {
+     "code": "8901764032905",
+     "error": null,
+     "seconds": 3.4,
+     "all_core_correct": false,
+     "field_acc": 0.2857142857142857
+    },
+    {
+     "code": "8901719117183",
+     "error": null,
+     "seconds": 3.84,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906009070834",
+     "error": null,
+     "seconds": 3.87,
+     "all_core_correct": false,
+     "field_acc": 0.3333333333333333
+    },
+    {
+     "code": "8904004400731",
+     "error": null,
+     "seconds": 4.2,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906009803777",
+     "error": null,
+     "seconds": 15.51,
+     "all_core_correct": false,
+     "field_acc": 0.5
+    },
+    {
+     "code": "8901262020039",
+     "error": null,
+     "seconds": 4.21,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906010500764",
+     "error": null,
+     "seconds": 4.48,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901088000451",
+     "error": null,
+     "seconds": 3.58,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8906002000494",
+     "error": null,
+     "seconds": 4.28,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901030818660",
+     "error": null,
+     "seconds": 3.67,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8904071700024",
+     "error": null,
+     "seconds": 3.7,
+     "all_core_correct": false,
+     "field_acc": 0.5
+    },
+    {
+     "code": "8901071211161",
+     "error": null,
+     "seconds": 3.91,
+     "all_core_correct": true,
+     "field_acc": 0.9090909090909091
+    },
+    {
+     "code": "8901764052910",
+     "error": null,
+     "seconds": 3.73,
+     "all_core_correct": false,
+     "field_acc": 0.5714285714285714
+    },
+    {
+     "code": "8904083303077",
+     "error": null,
+     "seconds": 4.52,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8908005144632",
+     "error": null,
+     "seconds": 10.77,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901595863280",
+     "error": null,
+     "seconds": 4.21,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901047816178",
+     "error": null,
+     "seconds": 3.89,
+     "all_core_correct": false,
+     "field_acc": 0.625
+    },
+    {
+     "code": "8908010900056",
+     "error": null,
+     "seconds": 4.08,
+     "all_core_correct": false,
+     "field_acc": 0.5454545454545454
+    },
+    {
+     "code": "8902080504060",
+     "error": null,
+     "seconds": 3.39,
+     "all_core_correct": false,
+     "field_acc": 0.3333333333333333
+    },
+    {
+     "code": "8901088068734",
+     "error": null,
+     "seconds": 3.76,
+     "all_core_correct": false,
+     "field_acc": 0.5
+    },
+    {
+     "code": "8901725100025",
+     "error": null,
+     "seconds": 4.15,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491990219",
+     "error": null,
+     "seconds": 3.93,
+     "all_core_correct": false,
+     "field_acc": 0.6666666666666666
+    },
+    {
+     "code": "8901207005527",
+     "error": null,
+     "seconds": 3.32,
+     "all_core_correct": false,
+     "field_acc": 0.7142857142857143
+    },
+    {
+     "code": "8901764042270",
+     "error": null,
+     "seconds": 3.96,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764092305",
+     "error": null,
+     "seconds": 9.97,
+     "all_core_correct": false,
+     "field_acc": 0.75
+    },
+    {
+     "code": "89006610",
+     "error": null,
+     "seconds": 3.58,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901725118938",
+     "error": null,
+     "seconds": 4.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901741000019",
+     "error": null,
+     "seconds": 3.83,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8902579103170",
+     "error": null,
+     "seconds": 3.8,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906017290125",
+     "error": null,
+     "seconds": 3.36
+    },
+    {
+     "code": "8906010500030",
+     "error": null,
+     "seconds": 4.01,
+     "all_core_correct": false,
+     "field_acc": 0.2222222222222222
+    },
+    {
+     "code": "8906090572842",
+     "error": null,
+     "seconds": 5.15,
+     "all_core_correct": false,
+     "field_acc": 0.9090909090909091
+    },
+    {
+     "code": "8901246005373",
+     "error": null,
+     "seconds": 3.93,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906069401210",
+     "error": null,
+     "seconds": 4.36,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901595873258",
+     "error": null,
+     "seconds": 3.81,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901144601004",
+     "error": null,
+     "seconds": 3.96,
+     "all_core_correct": false,
+     "field_acc": 0.875
+    },
+    {
+     "code": "8902301820764",
+     "error": null,
+     "seconds": 11.34,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901552005074",
+     "error": null,
+     "seconds": 3.85,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901123005397",
+     "error": null,
+     "seconds": 3.94,
+     "all_core_correct": true,
+     "field_acc": 0.9
+    },
+    {
+     "code": "8906002482481",
+     "error": null,
+     "seconds": 3.89,
+     "all_core_correct": false,
+     "field_acc": 0.0
+    },
+    {
+     "code": "8901808000785",
+     "error": null,
+     "seconds": 3.91,
+     "all_core_correct": false,
+     "field_acc": 0.9
+    },
+    {
+     "code": "8901063136465",
+     "error": null,
+     "seconds": 3.81,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491363020",
+     "error": null,
+     "seconds": 3.87,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491435000",
+     "error": null,
+     "seconds": 3.94,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901512144805",
+     "error": null,
+     "seconds": 4.49,
+     "all_core_correct": false,
+     "field_acc": 0.2727272727272727
+    },
+    {
+     "code": "8906006722194",
+     "error": null,
+     "seconds": 4.04,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491001731",
+     "error": null,
+     "seconds": 4.01,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    }
+   ]
+  },
+  {
+   "method": "cascade",
+   "labels": 58,
+   "field_accuracy": 0.8786008230452675,
+   "label_accuracy": 0.6896551724137931,
+   "per_field": {
+    "energy_kcal": 0.947,
+    "protein_g": 0.786,
+    "carbohydrate_g": 0.912,
+    "total_sugars_g": 0.891,
+    "added_sugars_g": 0.854,
+    "total_fat_g": 0.927,
+    "saturated_fat_g": 0.895,
+    "trans_fat_g": 0.938,
+    "fiber_g": 0.8,
+    "sodium_mg": 0.837,
+    "cholesterol_mg": 0.808
+   },
+   "failures": 0,
+   "median_seconds": 3.52,
+   "sanity_check": {
+    "caught_wrong": 3,
+    "false_alarms": 1,
+    "missed_wrong": 15
+   },
+   "rows": [
+    {
+     "code": "8901063139329",
+     "error": null,
+     "seconds": 5.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764061257",
+     "error": null,
+     "seconds": 3.21,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8904004402216",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": false,
+     "field_acc": 0.6666666666666666
+    },
+    {
+     "code": "8901764032912",
+     "error": null,
+     "seconds": 3.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491101844",
+     "error": null,
+     "seconds": 3.48,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906010500368",
+     "error": null,
+     "seconds": 3.38,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764012914",
+     "error": null,
+     "seconds": 3.33,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764092206",
+     "error": null,
+     "seconds": 3.41,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491366052",
+     "error": null,
+     "seconds": 3.38,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764082405",
+     "error": null,
+     "seconds": 3.61
+    },
+    {
+     "code": "8901063142015",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901012350010",
+     "error": null,
+     "seconds": 3.4,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491103794",
+     "error": null,
+     "seconds": 3.5,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764032905",
+     "error": null,
+     "seconds": 3.32,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8901719117183",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906009070834",
+     "error": null,
+     "seconds": 7.38,
+     "all_core_correct": false,
+     "field_acc": 0.3333333333333333
+    },
+    {
+     "code": "8904004400731",
+     "error": null,
+     "seconds": 3.54,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906009803777",
+     "error": null,
+     "seconds": 3.67,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901262020039",
+     "error": null,
+     "seconds": 3.6,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906010500764",
+     "error": null,
+     "seconds": 3.66,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901088000451",
+     "error": null,
+     "seconds": 3.44,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906002000494",
+     "error": null,
+     "seconds": 3.39,
+     "all_core_correct": false,
+     "field_acc": 0.9
+    },
+    {
+     "code": "8901030818660",
+     "error": null,
+     "seconds": 3.37,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8904071700024",
+     "error": null,
+     "seconds": 3.49,
+     "all_core_correct": false,
+     "field_acc": 0.875
+    },
+    {
+     "code": "8901071211161",
+     "error": null,
+     "seconds": 7.32,
+     "all_core_correct": true,
+     "field_acc": 0.9090909090909091
+    },
+    {
+     "code": "8901764052910",
+     "error": null,
+     "seconds": 3.27,
+     "all_core_correct": false,
+     "field_acc": 0.7142857142857143
+    },
+    {
+     "code": "8904083303077",
+     "error": null,
+     "seconds": 3.43,
+     "all_core_correct": false,
+     "field_acc": 0.75
+    },
+    {
+     "code": "8908005144632",
+     "error": null,
+     "seconds": 3.53,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901595863280",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901047816178",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": false,
+     "field_acc": 0.75
+    },
+    {
+     "code": "8908010900056",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8902080504060",
+     "error": null,
+     "seconds": 3.17,
+     "all_core_correct": false,
+     "field_acc": 0.8888888888888888
+    },
+    {
+     "code": "8901088068734",
+     "error": null,
+     "seconds": 3.47,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901725100025",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491990219",
+     "error": null,
+     "seconds": 3.6,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901207005527",
+     "error": null,
+     "seconds": 3.43,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901764042270",
+     "error": null,
+     "seconds": 3.49,
+     "all_core_correct": false,
+     "field_acc": 0.8571428571428571
+    },
+    {
+     "code": "8901764092305",
+     "error": null,
+     "seconds": 3.29,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "89006610",
+     "error": null,
+     "seconds": 7.04,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901725118938",
+     "error": null,
+     "seconds": 3.52,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901741000019",
+     "error": null,
+     "seconds": 7.54,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8902579103170",
+     "error": null,
+     "seconds": 3.39,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906017290125",
+     "error": null,
+     "seconds": 3.19
+    },
+    {
+     "code": "8906010500030",
+     "error": null,
+     "seconds": 7.68,
+     "all_core_correct": false,
+     "field_acc": 0.2222222222222222
+    },
+    {
+     "code": "8906090572842",
+     "error": null,
+     "seconds": 3.76,
+     "all_core_correct": false,
+     "field_acc": 0.7272727272727273
+    },
+    {
+     "code": "8901246005373",
+     "error": null,
+     "seconds": 3.47,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906069401210",
+     "error": null,
+     "seconds": 3.83,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901595873258",
+     "error": null,
+     "seconds": 3.57,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901144601004",
+     "error": null,
+     "seconds": 3.77,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8902301820764",
+     "error": null,
+     "seconds": 3.54,
+     "all_core_correct": false,
+     "field_acc": 0.0
+    },
+    {
+     "code": "8901552005074",
+     "error": null,
+     "seconds": 3.65,
+     "all_core_correct": false,
+     "field_acc": 0.6666666666666666
+    },
+    {
+     "code": "8901123005397",
+     "error": null,
+     "seconds": 3.56,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8906002482481",
+     "error": null,
+     "seconds": 7.4,
+     "all_core_correct": false,
+     "field_acc": 0.0
+    },
+    {
+     "code": "8901808000785",
+     "error": null,
+     "seconds": 3.61,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901063136465",
+     "error": null,
+     "seconds": 3.72,
+     "all_core_correct": false,
+     "field_acc": 0.2
+    },
+    {
+     "code": "8901491363020",
+     "error": null,
+     "seconds": 3.51,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491435000",
+     "error": null,
+     "seconds": 3.6,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901512144805",
+     "error": null,
+     "seconds": 8.63,
+     "all_core_correct": false,
+     "field_acc": 0.2727272727272727
+    },
+    {
+     "code": "8906006722194",
+     "error": null,
+     "seconds": 3.68,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    },
+    {
+     "code": "8901491001731",
+     "error": null,
+     "seconds": 3.58,
+     "all_core_correct": true,
+     "field_acc": 1.0
+    }
+   ]
   }
  ],
  "off_agreement": {

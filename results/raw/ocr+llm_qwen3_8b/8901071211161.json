@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 409.0,
+  "protein_g": 19.6,
+  "carbohydrate_g": 57.9,
+  "total_sugars_g": 1.8,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 11.0,
+  "saturated_fat_g": 6.5,
+  "trans_fat_g": 0.0,
+  "fiber_g": 33.2,
+  "sodium_mg": 4.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 409,
+  "energy_unit": "kcal",
+  "protein_g": 19.6,
+  "carbohydrate_g": 57.9,
+  "total_sugars_g": 1.8,
+  "added_sugars_g": 0,
+  "total_fat_g": 11,
+  "saturated_fat_g": 6.5,
+  "trans_fat_g": 0,
+  "fiber_g": 33.2,
+  "sodium_mg": 4,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "Pkg Mut Mid By Noble Prining Press & Consent No. - 2112000617\nNutritional Information, If a serve size is 1 Tbsp (15g#)\nPack contains 15 servings. # Approximate Values.\n*Based on Recommended daily allowance tor an\naverage adult (2000kcal)\nAttributes | #Per 100 g % RDA per serve*\nEnergy (kcal) | 409 | 3%\nProtein (g) | 19.6 | 5%\nCarbohydrate (g) | 57.9\nTotal Sugars (g) | 1.8\nAdded Sugars (g) | 0 | 0%\nDietary fibre (g) | 33.2\nTotal Fat (g) | 11 | 2%\nSaturated fat (g) | 6.5 | 4.4%\nTrans fat (g) | 0 | 0%\nCholesterol (mg)\nSodium (mg) | 4 | 0%"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.91,
+ "error": null
+}

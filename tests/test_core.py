@@ -14,23 +14,26 @@ def test_normalise_converts_kj_salt_and_serving():
     assert basis == "100g"
     assert n.energy_kcal == pytest.approx(555, abs=0.5)
     assert n.sodium_mg == pytest.approx(600)
-    n, basis, serving = normalise({"basis": "serving", "serving_size_g": 31, "energy": 140, "energy_unit": "kcal",
-                                   "total_fat_g": 3.5})
+    n, basis, serving = normalise(
+        {"basis": "serving", "serving_size_g": 31, "energy": 140, "energy_unit": "kcal", "total_fat_g": 3.5}
+    )
     assert serving == 31
     assert n.energy_kcal == pytest.approx(451.6, abs=0.1)
     assert n.total_fat_g == pytest.approx(11.29, abs=0.01)
 
 
 def test_rules_use_the_per_100g_column():
-    text = "\n".join([
-        "Per serve 25g | Per 100g",
-        "Energy | 603.7kj | 2322kj",
-        "Protein | 1.79g | 6.9g",
-        "Of which sugars | 1.07g | 4.1g",
-        "Fat, Total | 9.28g | 35.7g",
-        "Saturated Fat | 3.67g | 14,1g",
-        "Sodium | 211.9mg | 815mg",
-    ])
+    text = "\n".join(
+        [
+            "Per serve 25g | Per 100g",
+            "Energy | 603.7kj | 2322kj",
+            "Protein | 1.79g | 6.9g",
+            "Of which sugars | 1.07g | 4.1g",
+            "Fat, Total | 9.28g | 35.7g",
+            "Saturated Fat | 3.67g | 14,1g",
+            "Sodium | 211.9mg | 815mg",
+        ]
+    )
     raw = parse_rows(text)
     assert raw["energy"] == 2322 and raw["energy_unit"] == "kJ"
     assert raw["protein_g"] == 6.9
@@ -58,8 +61,10 @@ def test_sanity_checks_catch_misreads():
 
 
 def test_ingredient_flags():
-    f = ingredient_flags("Refined Wheat Flour (Maida), Sugar, Edible Vegetable Oil (Palm), Milk Solids, "
-                         "Emulsifiers (INS 322 from Soy), Flavour Enhancer (INS 627)")
+    f = ingredient_flags(
+        "Refined Wheat Flour (Maida), Sugar, Edible Vegetable Oil (Palm), Milk Solids, "
+        "Emulsifiers (INS 322 from Soy), Flavour Enhancer (INS 627)"
+    )
     assert {"gluten", "milk", "soy"} <= set(f["allergens"])
     assert {"palm oil", "added sugar", "flavour enhancer (MSG)"} <= set(f["flags"])
 

@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 418.0,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 7.4,
+  "saturated_fat_g": 1.05,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 200.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 418,
+  "energy_unit": "kcal",
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 7.4,
+  "saturated_fat_g": 1.05,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": 0.5,
+  "cholesterol_mg": null,
+  "_ocr": "1/4 du sachet (20 g) contient\n349 kJ | Matières | dont | sel | grasses | saturés | sucres\n84 kcal | 0.5 g | 7.4 g | 1.05 g\n4%** | 6%*** | 2%**) | 8%**) | 18%**)\nPour 100 g: 1744 kJ/418 kcal\nes | Suggestion de présentation\nButter Chicken = poulet au beurte"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 11.34,
+ "error": null
+}

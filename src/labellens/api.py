@@ -19,11 +19,12 @@ from .score import ingredient_flags, sanity_checks, traffic_lights
 WEB = Path(__file__).parent / "web"
 MAX_BYTES = 12 * 1024 * 1024
 METHODS = {
+    "cascade": "Vision model, re-read with OCR + qwen3:8b if the numbers don't add up (most accurate)",
     "vlm:gemma3:4b": "Vision model reads the photo (gemma3:4b)",
     "ocr+llm:qwen3:8b": "Apple Vision OCR, then qwen3:8b structures it",
     "ocr+rules": "Apple Vision OCR, then rules only (instant, no model)",
 }
-DEFAULT_METHOD = "ocr+llm:qwen3:8b"
+DEFAULT_METHOD = "cascade"  # best field accuracy in the benchmark
 
 app = FastAPI(
     title="LabelLens API",
@@ -46,8 +47,13 @@ async def _read(upload: UploadFile) -> bytes:
 
 @app.get("/api/health")
 def health() -> dict:
-    return {"status": "ok", "ocr": ocr.available(), "models": llm.installed_models(), "methods": METHODS,
-            "default_method": DEFAULT_METHOD}
+    return {
+        "status": "ok",
+        "ocr": ocr.available(),
+        "models": llm.installed_models(),
+        "methods": METHODS,
+        "default_method": DEFAULT_METHOD,
+    }
 
 
 @app.post("/api/scan")

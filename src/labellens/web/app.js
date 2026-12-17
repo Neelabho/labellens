@@ -22,8 +22,8 @@ document.querySelectorAll("button.tab").forEach((b) =>
     const h = await (await fetch("/api/health")).json();
     const sel = $("#method");
     for (const [k, v] of Object.entries(h.methods)) {
-      const needs = k.split(":").slice(1).join(":");
-      const ok = !needs || h.models.includes(needs);
+      const needs = k === "cascade" ? ["gemma3:4b", "qwen3:8b"] : [k.split(":").slice(1).join(":")].filter(Boolean);
+      const ok = needs.every((m) => h.models.includes(m));
       sel.insertAdjacentHTML("beforeend", `<option value="${esc(k)}" ${ok ? "" : "disabled"}>${esc(v)}${ok ? "" : " — not installed"}</option>`);
     }
     sel.value = h.default_method;
@@ -131,5 +131,5 @@ async function loadBench() {
       <td>${pct(m.per_field.total_fat_g)}</td><td>${pct(m.per_field.sodium_mg)}</td><td>${m.median_seconds.toFixed(1)}s</td></tr>`).join("");
   $("#bench").innerHTML = `<table><thead><tr><th>reader</th><th>fields correct</th><th>whole label correct</th><th>energy</th><th>sugars</th><th>fat</th><th>sodium</th><th>median time</th></tr></thead><tbody>${rows}</tbody></table>`;
   const o = d.off_agreement;
-  $("#off").innerHTML = `<b>${pct(o.products_fully_matching)}</b> of products have Open Food Facts numbers that fully match the label in their own photo (${pct(o.field_agreement)} of individual fields, ${o.products} products). Crowd data is a noisy ground truth, which is why this benchmark uses hand-checked labels.`;
+  $("#off").innerHTML = `<b>${pct(o.products_fully_matching)}</b> of products have Open Food Facts numbers that fully match the label in their own photo (${pct(o.field_agreement)} of individual fields, ${o.products} products). Crowd data is a noisy ground truth, which is why this benchmark is scored against the photos themselves.`;
 }

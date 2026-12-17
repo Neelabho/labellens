@@ -20,7 +20,7 @@ def image_url(code: str, key: str, rev, size: str = "full") -> str:
 
 
 def main(n: int = 160, seed: int = 7) -> None:
-    rows = [json.loads(l) for l in CAND.read_text().splitlines()]
+    rows = [json.loads(line) for line in CAND.read_text().splitlines()]
     # One product per brand where possible, so the set isn't dominated by a single manufacturer.
     random.Random(seed).shuffle(rows)
     seen_brand, picked = set(), []

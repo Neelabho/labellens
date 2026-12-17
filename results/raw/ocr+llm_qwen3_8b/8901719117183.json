@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 474.0,
+  "protein_g": 6.0,
+  "carbohydrate_g": 74.2,
+  "total_sugars_g": 32.6,
+  "added_sugars_g": 32.3,
+  "total_fat_g": 17.0,
+  "saturated_fat_g": 11.2,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 120.0,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": 166.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 166,
+  "energy": 474,
+  "energy_unit": "kcal",
+  "protein_g": 6,
+  "carbohydrate_g": 74.2,
+  "total_sugars_g": 32.6,
+  "added_sugars_g": 32.3,
+  "total_fat_g": 17,
+  "saturated_fat_g": 11.2,
+  "trans_fat_g": 0,
+  "fiber_g": null,
+  "sodium_mg": 120,
+  "salt_g": null,
+  "cholesterol_mg": 0,
+  "_ocr": "NUTRITIONAL INFORMATION~\nSERVE SITE: 166 g PER SERVE | AMOUNT | • PER SERVE%\nSERVINGS PER CONTAINER:6,06 | PER 100 g | CONTRIBUTION\nTO ADA®\nENERGY (kcal) | 474\nPROTEIN (g) | 6\nGARBOHYDRATE (g) | 74.2\nTOTAL SUGARS (g) | 32.6\nADDED SUGARS (g) | 32.3 | 10.7\nTOTAL FAT (g) | :17 | 4,2\nSATURATED FAT (g) | 11.2 | 8.4\nTRANS FAT (g) | 0 | 0\nCHOLESTEROL (mg) | 0\nSODIUM (mg) | 120 | 1\nANPPROX, VALUES •ROA REQUMEMENT FOR AVETASE ADULT PER DAY (2000 kal"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.84,
+ "error": null
+}

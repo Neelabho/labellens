@@ -12,7 +12,7 @@ def main() -> None:
     sub = p.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("scan", help="read one label photo")
     s.add_argument("image", type=Path)
-    s.add_argument("--method", default="ocr+llm:qwen3:8b")
+    s.add_argument("--method", default="cascade")
     b = sub.add_parser("bench", help="benchmark methods against the gold set")
     b.add_argument("methods", nargs="+")
     b.add_argument("--limit", type=int)
@@ -26,10 +26,15 @@ def main() -> None:
         from .score import sanity_checks, traffic_lights
 
         ex = run(a.method, a.image.read_bytes())
-        out = {"method": ex.method, "seconds": ex.seconds, "basis": ex.basis, "error": ex.error,
-               "per_100": ex.nutrition.present(),
-               "traffic_lights": {t.nutrient: t.level for t in traffic_lights(ex.nutrition)},
-               "warnings": sanity_checks(ex.nutrition)}
+        out = {
+            "method": ex.method,
+            "seconds": ex.seconds,
+            "basis": ex.basis,
+            "error": ex.error,
+            "per_100": ex.nutrition.present(),
+            "traffic_lights": {t.nutrient: t.level for t in traffic_lights(ex.nutrition)},
+            "warnings": sanity_checks(ex.nutrition),
+        }
         print(json.dumps(out, indent=2))
     elif a.cmd == "bench":
         from .bench import main as bench

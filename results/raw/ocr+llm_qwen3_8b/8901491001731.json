@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 543.0,
+  "protein_g": 6.9,
+  "carbohydrate_g": 53.6,
+  "total_sugars_g": 1.6,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 33.4,
+  "saturated_fat_g": 14.9,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": 20.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 20,
+  "energy": 543,
+  "energy_unit": "kcal",
+  "protein_g": 6.9,
+  "carbohydrate_g": 53.6,
+  "total_sugars_g": 1.6,
+  "added_sugars_g": 0,
+  "total_fat_g": 33.4,
+  "saturated_fat_g": 14.9,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "Maltodextrin, lodised Salt, Flavours (Natural & Nature Identical\nFlavouring Substances), Refined Wheat Flour (Maida), Black\nSalt, Hydrolysed Vegetable Protein, Tomato Powder, Acidity\nRegulators (330, 296), Yeast Extract, Salt Substitute (Potassiu\nChioride), Edible Starch, Flavour Enhancers (627, 631)).\n\"As flavouring agent. \"Contains Onion & Garlic\nALLERGEN ADVICE: Contains Wheat, Soy & Sulphite\nNUTRITIONAL INFORMATION^ | SERVE SIZE 20 g\nNutrients | Per 100 g | %RDA Per Serve\nEnergy | 543 kcal | 5%\nProtein | 6.9 g\nCarbohydrate | 53.6 g\nTotal Sugars | 1.6 g\nAdded Sugars | 0g | 0%\nTotal Fat | 33.4 g | 10%\nSaturated Fat | 14.9 g | 14%\nTrans Fat | 0.1 g | 1%"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 4.01,
+ "error": null
+}

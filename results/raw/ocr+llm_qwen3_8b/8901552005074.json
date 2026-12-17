@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 81.0,
+  "protein_g": 2.0,
+  "carbohydrate_g": 9.0,
+  "total_sugars_g": 0.5,
+  "added_sugars_g": null,
+  "total_fat_g": 4.3,
+  "saturated_fat_g": 0.4,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 600.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 81,
+  "energy_unit": "kcal",
+  "protein_g": 2.0,
+  "carbohydrate_g": 9.0,
+  "total_sugars_g": 0.5,
+  "added_sugars_g": null,
+  "total_fat_g": 4.3,
+  "saturated_fat_g": 0.4,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": 1.5,
+  "cholesterol_mg": null,
+  "_ocr": "as Gericht heiß genießen. Bitte Bedienungsan-\n, Geschirr erwärmt werden.\nr Hitze langsam erwärmen, nicht kochen.\ntel für 3 bis 5 Minuten erwärmt werden.\nØ Nährwerte pro : | 100 g\nBrennwert : | 341 kJ / 81 kcal\nFett : | 4,3 g\ndavon gesättigte Fettsäuren : | 0,4 g\n16 | Kohlenhydrate : | 9,0 g\ndavon Zucker : | < 0,5 g\nEiweiß : | 2,0 g\nıdien | Salz: | 1,5 g\nfssai\nLic. No.10012021000252\n8901552 005074\nLOT CODE:21 BRR-3CA)"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.85,
+ "error": null
+}

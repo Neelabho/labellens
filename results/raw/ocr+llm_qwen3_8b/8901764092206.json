@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 63.0,
+  "protein_g": 0.0,
+  "carbohydrate_g": 15.8,
+  "total_sugars_g": 14.9,
+  "added_sugars_g": 13.3,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 21.9,
+  "cholesterol_mg": null
+ },
+ "basis": "100ml",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100ml",
+  "serving_size_g": null,
+  "energy": 63,
+  "energy_unit": "kcal",
+  "protein_g": 0,
+  "carbohydrate_g": 15.8,
+  "total_sugars_g": 14.9,
+  "added_sugars_g": 13.3,
+  "total_fat_g": 0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 21.9,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "Nutrition information\n(approximate values)\nSERVING = 200 ml : 2.4\nSERVINGS IN THIS PACK\nAmount per serving\nCalories O\nPER 100ml | %RDA* PER SERVE\nEnergy | 63 kcal | 6.3%\nCarbohydrate | 15.8 g\nTotal sugars | 14.9g\nAdded sugars | 13.3 g | 53.2%\nTotal fat | 0g | 0%\nProtein | 0g\nSodium | 21.9mg | 2.2%"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.49,
+ "error": null
+}

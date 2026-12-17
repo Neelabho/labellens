@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 1017.5,
+  "protein_g": 29.5,
+  "carbohydrate_g": 171.25,
+  "total_sugars_g": 4.5,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 23.75,
+  "saturated_fat_g": 4.75,
+  "trans_fat_g": 0.0,
+  "fiber_g": 25.0,
+  "sodium_mg": 0.5,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "serving",
+ "serving_size_g": 40.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "serving",
+  "serving_size_g": 40,
+  "energy": 407,
+  "energy_unit": "kcal",
+  "protein_g": 11.8,
+  "carbohydrate_g": 68.5,
+  "total_sugars_g": 1.8,
+  "added_sugars_g": 0,
+  "total_fat_g": 9.5,
+  "saturated_fat_g": 1.9,
+  "trans_fat_g": 0,
+  "fiber_g": 10,
+  "sodium_mg": 0.2,
+  "salt_g": null,
+  "cholesterol_mg": 0,
+  "_ocr": "Nutritional Information**\n10 SERVINGS IN THIS PACK | SERVE SIZE 40 g\nPER | PER SERVE | % RDA\nNUTRIENTS | (40g) | PER SERVE\n100 g | 8% | ENERGY (kcal) | 407 | 163\nPROTEIN (g) | 11.8 | 4.7\nTOTAL FAT (g) | 9.5 | 3.8 | 6%\nPUFA (g) | 4 | 1.6\nMUFA (g) | 3.6 | 1.4\nSATURATED FAT (g) | 1.9 | 0.8 | 4%\nTRANS FAT (g) | 0 | 0 | 0%\nCHOLESTEROL (mg) | 0 | 0\nCARBOHYDRATE (g) | 68.5 | 27.4\nTOTAL SUGARS (g) | 1.8 | 0.7\nADDED SUGARS(g) | 0 | 0 | 0%\nTOTAL DIETARY FIBRE (g) | 10 | 4\n3.8 | 1.5\nSOLUBLE FIBRE (g) | 6.2 | 2.4 | INSOLUBLE FIBRE (g) | 2.9 | 1.1 | IRON (mg) | 106 | 42.4 | MAGNESIUM (mg) | 9.5 | 3.8 | SODIUM (mg) | 0.2%\nZINC (mg) | 2 | 0.8\n#APPROXIMATE VALUES^\nINGREDIENT: ROLLED OAT FLAKES* | PAEMAN POMTAM WUCAE DADLSY"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 4.11,
+ "error": null
+}

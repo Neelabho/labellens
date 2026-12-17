@@ -28,7 +28,7 @@
 
       <form id="scan-form" class="scanner">
         <label class="drop" id="drop">
-          <input type="file" id="image" name="image" accept="image/*" capture="environment" required hidden>
+          <input type="file" id="image" name="image" accept="image/*" capture="environment" hidden>
           <img id="preview" alt="" hidden>
           <span class="drop-hint" id="drop-hint"><b>Drop a label photo</b> or tap to take one</span>
         </label>
@@ -70,7 +70,7 @@
     <section id="view-bench" class="view" hidden>
       <div class="intro">
         <h1>How well do local models read Indian labels?</h1>
-        <p>60 nutrition-table photos of Indian-barcode products from Open Food Facts, each transcribed by hand from the photo. A field counts as correct within ±2% (or ±0.15 g, ±2 kcal, ±5 mg).</p>
+        <p>60 nutrition-table photos of Indian-barcode products from Open Food Facts, each transcribed from the photo itself (AI-assisted, checked for internal consistency). A field counts as correct within ±2% (or ±0.15 g, ±2 kcal, ±5 mg).</p>
       </div>
       <div id="bench" class="card"></div>
       <div id="off" class="card callout"></div>

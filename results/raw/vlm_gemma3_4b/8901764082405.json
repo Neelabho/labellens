@@ -1,0 +1,38 @@
+{
+ "nutrition": {
+  "energy_kcal": 147.0,
+  "protein_g": 0.0,
+  "carbohydrate_g": 0.0,
+  "total_sugars_g": 0.0,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": 0.0,
+  "trans_fat_g": 0.0,
+  "fiber_g": 0.0,
+  "sodium_mg": 110.0,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100ml",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100ml",
+  "serving_size_g": null,
+  "energy": 147,
+  "energy_unit": "kcal",
+  "protein_g": 0.0,
+  "carbohydrate_g": 0.0,
+  "total_sugars_g": 0.0,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": 0.0,
+  "trans_fat_g": 0.0,
+  "fiber_g": 0.0,
+  "sodium_mg": 110,
+  "salt_g": 0.1,
+  "cholesterol_mg": 0.0
+ },
+ "method": "vlm:gemma3:4b",
+ "seconds": 3.61,
+ "error": null
+}

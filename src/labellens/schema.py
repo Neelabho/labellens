@@ -53,8 +53,11 @@ class Extraction(BaseModel):
 LABEL_SCHEMA = {
     "type": "object",
     "properties": {
-        "basis": {"type": "string", "enum": ["100g", "100ml", "serving"],
-                  "description": "Which column the numbers come from; prefer the per 100 g / 100 ml column"},
+        "basis": {
+            "type": "string",
+            "enum": ["100g", "100ml", "serving"],
+            "description": "Which column the numbers come from; prefer the per 100 g / 100 ml column",
+        },
         "serving_size_g": {"type": ["number", "null"]},
         "energy": {"type": ["number", "null"]},
         "energy_unit": {"type": "string", "enum": ["kcal", "kJ"]},
@@ -100,9 +103,16 @@ def normalise(raw: dict) -> tuple[Nutrition, str, float | None]:
     if sodium is None and (salt := num("salt_g")) is not None:
         sodium = round(salt / 2.5 * 1000, 1)
     n = Nutrition(
-        energy_kcal=energy, protein_g=num("protein_g"), carbohydrate_g=num("carbohydrate_g"),
-        total_sugars_g=num("total_sugars_g"), added_sugars_g=num("added_sugars_g"), total_fat_g=num("total_fat_g"),
-        saturated_fat_g=num("saturated_fat_g"), trans_fat_g=num("trans_fat_g"), fiber_g=num("fiber_g"),
-        sodium_mg=sodium, cholesterol_mg=num("cholesterol_mg"),
+        energy_kcal=energy,
+        protein_g=num("protein_g"),
+        carbohydrate_g=num("carbohydrate_g"),
+        total_sugars_g=num("total_sugars_g"),
+        added_sugars_g=num("added_sugars_g"),
+        total_fat_g=num("total_fat_g"),
+        saturated_fat_g=num("saturated_fat_g"),
+        trans_fat_g=num("trans_fat_g"),
+        fiber_g=num("fiber_g"),
+        sodium_mg=sodium,
+        cholesterol_mg=num("cholesterol_mg"),
     )
     return n, basis, serving

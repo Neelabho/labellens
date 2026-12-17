@@ -21,7 +21,10 @@ Return the numbers exactly as printed. If the label has both a "per 100 g / 100 
 If only per-serving values are printed, set basis to "serving" and give serving_size_g.
 Use null for anything that is not printed. Energy may be in kcal or kJ; report the kcal value if both are printed. Sodium is usually in mg; if only salt is printed, fill salt_g."""
 
-OCR_PROMPT = PROMPT + "\n\nThe label was read by OCR. Each line is one table row; cells are separated by ' | '.\n\nOCR text:\n{text}"
+OCR_PROMPT = (
+    PROMPT
+    + "\n\nThe label was read by OCR. Each line is one table row; cells are separated by ' | '.\n\nOCR text:\n{text}"
+)
 
 
 def prepare_image(data: bytes, max_side: int = 1600) -> bytes:
@@ -35,15 +38,22 @@ def prepare_image(data: bytes, max_side: int = 1600) -> bytes:
 
 def _result(method: str, raw: dict, t0: float) -> Extraction:
     n, basis, serving = normalise(raw)
-    return Extraction(nutrition=n, basis=basis, serving_size_g=serving, raw=raw, method=method,
-                      seconds=round(time.perf_counter() - t0, 2))
+    return Extraction(
+        nutrition=n,
+        basis=basis,
+        serving_size_g=serving,
+        raw=raw,
+        method=method,
+        seconds=round(time.perf_counter() - t0, 2),
+    )
 
 
 def _fail(method: str, err: Exception, t0: float) -> Extraction:
     from .schema import Nutrition
 
-    return Extraction(nutrition=Nutrition(), method=method, error=str(err)[:300],
-                      seconds=round(time.perf_counter() - t0, 2))
+    return Extraction(
+        nutrition=Nutrition(), method=method, error=str(err)[:300], seconds=round(time.perf_counter() - t0, 2)
+    )
 
 
 def with_vlm(image: bytes, model: str = "gemma3:4b") -> Extraction:
@@ -111,7 +121,7 @@ def parse_rows(text: str) -> dict:
         if field is None or field in raw:
             continue
         values = [m for c in cells[1:] for m in NUM_RE.finditer(c)] or list(NUM_RE.finditer(cells[0]))
-        values = [m for m in values if not (m.group(2) or "").lower() in ("mcg", "µg")]
+        values = [m for m in values if (m.group(2) or "").lower() not in ("mcg", "µg")]
         if not values:
             continue
         m = values[col] if col is not None and col < len(values) else values[0]
@@ -136,7 +146,22 @@ def with_ocr_rules(image: bytes) -> Extraction:
         return _fail("ocr+rules", e, t0)
 
 
+def cascade(first: Extraction, second) -> Extraction:
+    """Keep the first reading unless it fails the consistency checks; then try the second reader."""
+    from .score import sanity_checks
+
+    if first.error is None and not sanity_checks(first.nutrition):
+        first.method = "cascade"
+        return first
+    alt = second()
+    alt.seconds = round(alt.seconds + first.seconds, 2)
+    alt.method = "cascade"
+    return alt if alt.error is None else first
+
+
 def run(method: str, image: bytes) -> Extraction:
+    if method == "cascade":  # vision model first, OCR + LLM when its numbers don't add up
+        return cascade(with_vlm(image), lambda: with_ocr_llm(image))
     kind, _, model = method.partition(":")
     if kind == "vlm":
         return with_vlm(image, model or "gemma3:4b")

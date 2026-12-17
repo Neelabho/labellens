@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 558.0,
+  "protein_g": 5.6,
+  "carbohydrate_g": 56.2,
+  "total_sugars_g": 2.0,
+  "added_sugars_g": 1.7,
+  "total_fat_g": 34.5,
+  "saturated_fat_g": 15.5,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": 680.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": 20.0,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": 20,
+  "energy": 558,
+  "energy_unit": "kcal",
+  "protein_g": 5.6,
+  "carbohydrate_g": 56.2,
+  "total_sugars_g": 2.0,
+  "added_sugars_g": 1.7,
+  "total_fat_g": 34.5,
+  "saturated_fat_g": 15.5,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": 680,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "a neoistered trade mark of repsico, ins.\nNutrtion Infermation^\nServe Siz 20g | 2.1 Serves in this pack\nNutrients | Per 100g | %RDA\nPer Serve\nEnergy | 558 kcal | 6%\nProtein | 5.6 g\nCarbohydrate | 56.2 g\nTotal Sugars | 2.0 g | 1% | Added Sugars | 1.7 g | 10%\nTotal Fat | 34.5 g\n15.5 g | 14%\nSaturated Fat | 1%\nTrans Fat | 0.1 g | 7%\nSodium | 680 mg\nMAnnmyimate"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.87,
+ "error": null
+}

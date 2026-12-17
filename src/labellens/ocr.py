@@ -55,7 +55,7 @@ def recognize(image_bytes: bytes) -> list[Line]:
 def sort_lines(lines: list[Line]) -> list[Line]:
     """Group boxes into rows by vertical centre, then order each row left to right."""
     rows: list[list[Line]] = []
-    for ln in sorted(lines, key=lambda l: l.box[1] + l.box[3] / 2):
+    for ln in sorted(lines, key=lambda x: x.box[1] + x.box[3] / 2):
         cy = ln.box[1] + ln.box[3] / 2
         if rows:
             last = rows[-1][0]
@@ -63,7 +63,7 @@ def sort_lines(lines: list[Line]) -> list[Line]:
                 rows[-1].append(ln)
                 continue
         rows.append([ln])
-    return [ln for row in rows for ln in sorted(row, key=lambda l: l.box[0])]
+    return [ln for row in rows for ln in sorted(row, key=lambda x: x.box[0])]
 
 
 def rows_text(lines: list[Line]) -> str:

@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 468.0,
+  "protein_g": 12.1,
+  "carbohydrate_g": 65.0,
+  "total_sugars_g": 12.3,
+  "added_sugars_g": null,
+  "total_fat_g": 17.7,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 468,
+  "energy_unit": "kcal",
+  "protein_g": 12.1,
+  "carbohydrate_g": 65.0,
+  "total_sugars_g": 12.3,
+  "added_sugars_g": null,
+  "total_fat_g": 17.7,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "salt_g": null,
+  "cholesterol_mg": null,
+  "_ocr": "PROPRIETARY FOOD\nCategory 15: Ready-to-eat Savouries\nSub Category 15.ł: Snacks and Savouries-Flour or Starch Based (Pulses & Legumesy\nNutritional Information* Per 100g\nEnergy | 468 Kc.\nProtein | 12.1g\nCarbohydrates | 65.0 g\nof which Sugar | 12.3\nFat | 17.7\n*These are approximate values.\nTotal Saturated Fat content not more than 7.0 Per cent by we | Total Trans Fat content not more than 0.2 Per cent by weight\nMsy Dotail Price"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.64,
+ "error": null
+}

@@ -1,0 +1,39 @@
+{
+ "nutrition": {
+  "energy_kcal": 481.0,
+  "protein_g": 9.1,
+  "carbohydrate_g": 68.0,
+  "total_sugars_g": 13.1,
+  "added_sugars_g": 11.9,
+  "total_fat_g": 20.9,
+  "saturated_fat_g": 10.4,
+  "trans_fat_g": 0.0,
+  "fiber_g": 7.3,
+  "sodium_mg": 368.0,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "serving_size_g": null,
+  "energy": 481,
+  "energy_unit": "kcal",
+  "protein_g": 9.1,
+  "carbohydrate_g": 68,
+  "total_sugars_g": 13.1,
+  "added_sugars_g": 11.9,
+  "total_fat_g": 20.9,
+  "saturated_fat_g": 10.4,
+  "trans_fat_g": 0,
+  "fiber_g": 7.3,
+  "sodium_mg": 368,
+  "salt_g": null,
+  "cholesterol_mg": 0,
+  "_ocr": "Serving Sizae Approx 17 g laprox. 2 Biscurts) | NUTRITION INFORMATION | Per\nNo. of Servings per pack - About 6 | Serve\nApprox. Values per 100 g | (%) RDA\nEnergy | 481 kcal | 4\nProtein | 9.1 g\nCarbohydrate | 68 g\nof which Total Sugars | 13.1 g\nAdded Sugars | 11.9 g | 4\nDietary Fibre | 7.3 g\nTotal Fat | 20.9 g\nSaturated fatty acids | 10.4 g\nMono unsaturated fatty acids | 7.9 g\nPoly unsaturated fatty acids | 2.3 g\nTrans fatty acids | 0 g | 0\nCholesterol | 0 mg\nSodium | 368 mg | 3\nAGuideline Daily Amount of an average eluh\n(based on 2000 kcal diet)"
+ },
+ "method": "ocr+llm:qwen3:8b",
+ "seconds": 3.93,
+ "error": null
+}
