@@ -1,0 +1,36 @@
+{
+ "nutrition": {
+  "energy_kcal": 2000.0,
+  "protein_g": 539.0,
+  "carbohydrate_g": 7.4,
+  "total_sugars_g": 0.9,
+  "added_sugars_g": 5.2,
+  "total_fat_g": 8.5,
+  "saturated_fat_g": 29.5,
+  "trans_fat_g": null,
+  "fiber_g": 4.7,
+  "sodium_mg": 760.0,
+  "cholesterol_mg": 1.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "protein_g": 539.0,
+  "carbohydrate_g": 7.4,
+  "total_sugars_g": 0.9,
+  "added_sugars_g": 5.2,
+  "fiber_g": 4.7,
+  "total_fat_g": 8.5,
+  "saturated_fat_g": 29.5,
+  "cholesterol_mg": 1.0,
+  "sodium_mg": 760.0,
+  "energy": 2000.0,
+  "_ocr": "NUTRITIONAL INFORMATION* | PER 100g | % DAILY VALUE OF | ENERGY | RDA^ PER 30g\nPROTEIN | 539 Kcal | 8%\nCARBOHYDRATES | 7.4 g\nTOTAL SUGARS | 0.9(\nADDED SUGARS | 5.2 g\nTOTAL DIETARY FIBER | 4.7 g | 3%\nTOTAL FAT | 8.5 g\nSATURATED FAT | 29.5g | 13%\n14.0g | 19% | TRANS FAT | < 0.1g\nCHOLESTEROL | <1%\n<1mg\nSODIUM | 760 mg | 11 %\n*APPROXIMATE VALUES | GUIDELINE DAILY AMOUNT ACCORDNG TO | \"RECOMMENDED DIETARY ALLOWANCE FOR AVERAGE ADUIT PER DA\n(2000 KCAL DIET) AS PER FSSR (LABELLING & DISPLAY).\nSERVING PER PACKAGE*:1 | SERVING SIZE: 30"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.23,
+ "error": null
+}

@@ -1,0 +1,35 @@
+{
+ "nutrition": {
+  "energy_kcal": 587.0,
+  "protein_g": 1.13,
+  "carbohydrate_g": 4.23,
+  "total_sugars_g": 42.08,
+  "added_sugars_g": null,
+  "total_fat_g": 8.61,
+  "saturated_fat_g": 20.57,
+  "trans_fat_g": 14.12,
+  "fiber_g": 0.0,
+  "sodium_mg": null,
+  "cholesterol_mg": 6.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 587.0,
+  "carbohydrate_g": 4.23,
+  "total_sugars_g": 42.08,
+  "total_fat_g": 8.61,
+  "saturated_fat_g": 20.57,
+  "trans_fat_g": 14.12,
+  "protein_g": 1.13,
+  "fiber_g": 0.0,
+  "cholesterol_mg": 6.0,
+  "_ocr": "*Nuational Informatio, Per 100 g\n587 kcal\n1. Energy | 37.89 g\n2. Carbohydrate | 4.23 g\nSugar | 42.08 g\n3. Total Fat | 8.61 g\nSaturated Fatty Acids | Monounsaturated Fatty Acids | 20.57 g\nPolyunsaturated Fatty Acids | 6.70 g\n0 g\nTrans Fatty Acids | 14.12 g\n4. Protein | 1.13 g\n5. Fiber | 00 mc\n7. Cholesterol | 6. Sodium | 0 m\n*These are approximate values | SOADRFTARY FOOD"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.08,
+ "error": null
+}

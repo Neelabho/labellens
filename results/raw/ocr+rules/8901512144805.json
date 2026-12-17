@@ -1,0 +1,27 @@
+{
+ "nutrition": {
+  "energy_kcal": null,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 92.3,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "total_fat_g": 92.3,
+  "_ocr": "uring | n Or | 003 (TS) | 0., 31, | 0013021000891 | : 9022, GIDC\nte Fat Refined Eaile Grnontitut Ol (Ti, oded Sal. | ingredients: Roasted Peanuts (92.3%), Suga, hydrogeazts | Copper (mg) | Zind (mg) | Sodium (mg) | Cholesterol (mg) | Trans Fatty Acid (g) | Poly Unsaturated Fatty Acids (g) | Mono Unsaturated Fatty Acids (g) | Saturated Fatty Acids (g) | Fat (g) | Dietary Fiber (g) | Added Sugars (g | Total Sugars (g) | Carbohydrate (g) | Protein (g) | Energy (kcal) | About 31 per pack servings | Serving Size 30g (2 lablespoon) | INFORMATION | NUTRITIONAL\n0.8 | 2.7 | 142 | 0.0 | 0.0 | 5.8 | 28.5 | 11.5 | 48.0 | 4.0 | 5.2 | 9.2 | 22.7 | 26.0 | 619 | Per 100g)\n0.2 | 0.8 | 42.6 | 0.0 | 0.0 | 1.7 | 8.6 | 3.5 | 14.4 | 1.6 | 2.8 | 6.8 | 7.8 | 186 | Serve | Per | Peanut Butter Crunchy | Sundrop Regular | 12.0 | 4.8 | 0.0 | 15.7 | 21.5 | 14.4 | Serve | %RDA Per"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.2,
+ "error": null
+}

@@ -1,0 +1,31 @@
+{
+ "nutrition": {
+  "energy_kcal": 100.0,
+  "protein_g": 577.0,
+  "carbohydrate_g": 80.0,
+  "total_sugars_g": 9.5,
+  "added_sugars_g": null,
+  "total_fat_g": 373.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 100.0,
+  "total_fat_g": 373.0,
+  "carbohydrate_g": 80.0,
+  "total_sugars_g": 9.5,
+  "protein_g": 577.0,
+  "_ocr": "Approx. Value\nper 100 g; Energy\n(373 kcal), Fat (2.5 g),\nCarbohydrate (80 g), of which\nSugar* (9.5 g). | *Sucrose\nVitamin B1-2.8mg, Niacin-30 mg,\nBiotin-25 mcg, Pantothenic Acid-5.0 mg,\nlodine-198 mcg, Magnesium-82.5 mg,\nIron-44.5 mg, Vitamin C-188 mg,\nVitamin B12-5.65 mcg, Vitamin B2-2.8 mg,\nVitamin B6-3.15 mg, Folic Acid-562 mcg,\nVitamin D-3.15 mcg, Calcium-577 mg, Protein-7.5 g,\nVitamin A-625.0 mcg, Copper-875.0 mcg, Zinc-4.6 mg.\nIngredients: Cereal extract (49%) [Barley, Wheat, Millet), Malted"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.15,
+ "error": null
+}

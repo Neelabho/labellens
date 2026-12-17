@@ -1,0 +1,35 @@
+{
+ "nutrition": {
+  "energy_kcal": 5.0,
+  "protein_g": 6.7,
+  "carbohydrate_g": 52.0,
+  "total_sugars_g": 0.6,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 10.0,
+  "saturated_fat_g": 14.0,
+  "trans_fat_g": 1.0,
+  "fiber_g": null,
+  "sodium_mg": 6.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 5.0,
+  "protein_g": 6.7,
+  "carbohydrate_g": 52.0,
+  "total_sugars_g": 0.6,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 10.0,
+  "saturated_fat_g": 14.0,
+  "trans_fat_g": 1.0,
+  "sodium_mg": 6.0,
+  "_ocr": "NUTRITONAL IL RMATION^ | SERVE S% | 420 g**\nNutrients | Per 100 g | %RDfrer Seye\n548 kcal | 5%\nEnergy\nProtein | 6.7 g\nCarbohydrate | 52.0 g\nTotal Sugars | 0.6 g\nAdded Sugars | 0.0 g | 0%\nTotal Fat | 10%\n35.0 g\nSaturated Fat | 14%\n15.5 g\nTrans Fat | 1%\n0.1 g\nSodium | 6%\n591 mg\n**Pack<20 g is a single consumption pack. | 'Approximate Values"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.19,
+ "error": null
+}

@@ -1,0 +1,35 @@
+{
+ "nutrition": {
+  "energy_kcal": 6.0,
+  "protein_g": 4.0,
+  "carbohydrate_g": 66.0,
+  "total_sugars_g": 422.0,
+  "added_sugars_g": 5.0,
+  "total_fat_g": null,
+  "saturated_fat_g": 16.0,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 3.0,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 6.0,
+  "protein_g": 4.0,
+  "carbohydrate_g": 66.0,
+  "total_sugars_g": 422.0,
+  "added_sugars_g": 5.0,
+  "saturated_fat_g": 16.0,
+  "trans_fat_g": 0.0,
+  "cholesterol_mg": 0.0,
+  "sodium_mg": 3.0,
+  "_ocr": "Serving Size: 1piece x 28g | PROPRIE\nPack Contains 6 Serves | INGREDI\nHYDROG\nNUTRITIONAL | Per serve | % RDA* | SOLIDS, | INFORMATION # | (Per 100g) | (28g) | Per serve | ARTIFIC\nEnergy | 433kcal | 121kcal | 6% | WHEAT\nProtein | 4g | 1g | GLUCOS\nCarbohydrate | 66g | 18g | VEGETAE\nTotal Sugar | 37g | 10g | 422),\n37g | IUC | 20% | MILK SO\nAdded Sugar | 281), I0 | Total Fat | 17g | 5g | 7% | 440, | 4\nSaturated Fat | 13g | 3.6g | 16% | (341(i)\nTrans Fat | 0g | 0g | 0% | (Numbers in\nCholesterol | 0mg | 0mg | Allergen l\nSodium | 185mg | 52mg | 3% | Polyols\n* Recommended Dietary Allowance of an average adult per day (Basis 2000kcal diet) | # Indicative Values | laxative"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.29,
+ "error": null
+}

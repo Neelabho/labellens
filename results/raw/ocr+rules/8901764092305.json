@@ -1,0 +1,28 @@
+{
+ "nutrition": {
+  "energy_kcal": 1.0,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": 0.0,
+  "added_sugars_g": null,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 1.0,
+  "total_sugars_g": 0.0,
+  "_ocr": "NUTRITION FACTS (TYPICAL VALUESARMA\nENERGY: 54Kcal | 1 CARBOHYDI\nSUGAR: 13g | PROTEIN: 0g"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.02,
+ "error": null
+}

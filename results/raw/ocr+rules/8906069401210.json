@@ -1,0 +1,33 @@
+{
+ "nutrition": {
+  "energy_kcal": 189.23,
+  "protein_g": 7.91,
+  "carbohydrate_g": 5.64,
+  "total_sugars_g": 2.37,
+  "added_sugars_g": null,
+  "total_fat_g": 15.01,
+  "saturated_fat_g": 3.41,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 109.77,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 189.23,
+  "protein_g": 7.91,
+  "carbohydrate_g": 5.64,
+  "total_sugars_g": 2.37,
+  "total_fat_g": 15.01,
+  "saturated_fat_g": 3.41,
+  "sodium_mg": 109.77,
+  "_ocr": "Nutritional | Approx. Approx.\nInformation | values per values per\n(Serving Size 30g) | 100g | serve\nEnergy (kcal) | 630.78 | 189.23\nProtein (g) | 26.35 | 7.91\nCarbohydrates (g) | 18.80 | 5.64\n-Sugar (g) | 7.89 | 2.37\nFat (g) | 50.02 | 15.01 | CONTAINS NO MILK OR MILK DERIVATIVES | Ire | - Irans Fat (g) | 0.00 | 0.00\n-Saturated Fat (g) | 11.35 | 3.41\nto | - Cholesterol (mg) | 0.00 | 0.00\nSodium (mg) | 365.91 | 109.77\nVitamin B3 (ug) | 13668.00 | 4100.40\nVitamin E (IU) | 15.81 | 4.74\nVitamin B6 (ug) | 585.00 | 175.50\nTrans fat free."
+ },
+ "method": "ocr+rules",
+ "seconds": 0.1,
+ "error": null
+}

@@ -1,0 +1,33 @@
+{
+ "nutrition": {
+  "energy_kcal": 320.0,
+  "protein_g": 13.0,
+  "carbohydrate_g": 80.0,
+  "total_sugars_g": 80.0,
+  "added_sugars_g": 138.0,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 17.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "protein_g": 13.0,
+  "energy": 320.0,
+  "total_fat_g": 0.0,
+  "carbohydrate_g": 80.0,
+  "sodium_mg": 17.0,
+  "total_sugars_g": 80.0,
+  "added_sugars_g": 138.0,
+  "_ocr": "NUTRITIONAL FACTS* | Per 100g\nProtein | Calcium | 13mg\nEnergy | 320kcal\nFat | 0g | Lron | 1.5mg\nCarbohydrate | 80g\nSodium | 17mg | Phosphorus | 5mg\nNatural Sugars | 80g\nAdded Sugar | Potassium | 138mg"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.05,
+ "error": null
+}

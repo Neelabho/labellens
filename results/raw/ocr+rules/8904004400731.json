@@ -1,0 +1,33 @@
+{
+ "nutrition": {
+  "energy_kcal": 564.0,
+  "protein_g": 8.97,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 37.48,
+  "saturated_fat_g": 16.42,
+  "trans_fat_g": 0.1,
+  "fiber_g": 4.04,
+  "sodium_mg": 984.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 564.0,
+  "protein_g": 8.97,
+  "fiber_g": 4.04,
+  "total_fat_g": 37.48,
+  "saturated_fat_g": 16.42,
+  "trans_fat_g": 0.1,
+  "sodium_mg": 984.0,
+  "_ocr": "NUTRITIONAL INFORMATION (Approximate Values)\nPer 100g | %RDA\nPer Serve t\nEnergy | 564 kcal | 5.64\nProtein | 8.97 g\nCarbohydrate | -\n47.71 g | - | Total Sugars | 0g | - | Added Sugars | 0g\nDietary Fiber | 4.04 g | -\nTotal Fat | 37.48 g | 11.19\nSaturated Fat | 16.42 g | 14.93\nTrans Fat | <0.1*g | <1#\nSodium | 984 mg | 9.84\n%RDA values are based on 2000 kcal diet. † Per Serve\nsize is 20g; 10 Serving in this pack.#Limit of quantification."
+ },
+ "method": "ocr+rules",
+ "seconds": 0.13,
+ "error": null
+}

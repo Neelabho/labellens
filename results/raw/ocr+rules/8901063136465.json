@@ -1,0 +1,36 @@
+{
+ "nutrition": {
+  "energy_kcal": 140.0,
+  "protein_g": 3.0,
+  "carbohydrate_g": 8.0,
+  "total_sugars_g": 7.0,
+  "added_sugars_g": null,
+  "total_fat_g": 3.5,
+  "saturated_fat_g": 10.0,
+  "trans_fat_g": 0.0,
+  "fiber_g": 0.0,
+  "sodium_mg": 6.0,
+  "cholesterol_mg": 1.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 140.0,
+  "total_fat_g": 3.5,
+  "saturated_fat_g": 10.0,
+  "trans_fat_g": 0.0,
+  "cholesterol_mg": 1.0,
+  "sodium_mg": 6.0,
+  "carbohydrate_g": 8.0,
+  "fiber_g": 0.0,
+  "total_sugars_g": 7.0,
+  "protein_g": 3.0,
+  "_ocr": "- NEZ I1 CLA\nNutrition Facts | wedf.fsecinglat | вие,нйльакуле ( | m e falte\nValeur nutritive | неоdа: вееса\nMacBook Ap\nPer 3 Rusks (31 g)\nPar 3 Biscottes (31 g)\nAmount | % Daily Value\n%Valeur Quotidienne | U\nTeneur\nCalories / Calories 140\nFat/ Lipides 3.5 g\nSaturated / Saturés 2 g | 10%\n+ Trans/Trans 0 g\nCholesterol / Cholestérol 1 mg\nSodium / Sodium 145 mg | 6%\nCarbohydrate / Glucides 24 g | 8%\nFibre / Fibres 0 g | 0 %\nSugars / Sucres 7 g\nProtein / Protéines 3 g\nVitamin D / Vitamine D | 0 %\nCalcium / Calcium | 2%\nIron / Fer | 1%\nPotassium / Potassium | 1%\nPKD./ EMBALLE\nBEST BEFORE /\nMEILLEUR AVANT\nBATCH NO./\nN° DE LOT"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.2,
+ "error": null
+}

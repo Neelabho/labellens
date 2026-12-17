@@ -1,0 +1,38 @@
+{
+ "nutrition": {
+  "energy_kcal": 514.0,
+  "protein_g": 7.0,
+  "carbohydrate_g": 63.3,
+  "total_sugars_g": 2.0,
+  "added_sugars_g": 2.0,
+  "total_fat_g": 25.0,
+  "saturated_fat_g": 12.0,
+  "trans_fat_g": 0.1,
+  "fiber_g": 4.0,
+  "sodium_mg": 868.0,
+  "cholesterol_mg": 1.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "salt_g": 43.0,
+  "energy": 514.0,
+  "protein_g": 7.0,
+  "carbohydrate_g": 63.3,
+  "total_sugars_g": 2.0,
+  "added_sugars_g": 2.0,
+  "fiber_g": 4.0,
+  "total_fat_g": 25.0,
+  "saturated_fat_g": 12.0,
+  "trans_fat_g": 0.1,
+  "cholesterol_mg": 1.0,
+  "sodium_mg": 868.0,
+  "_ocr": "CHICKPEAFLOUR, EDIBLE COMMON SALT, SPICES & COMLIMENTS 2% KLIMIN, CHILLI, | RICE MEAL (43%). EDI LE VEGETABIE OIL (PALMOLEIN, RICE BRAN), COBN MEAL (13%), | INGREDIENTS:\ny DRATE | EGETABLE POWDER (ONION, GARLIC),\nBLACK PEPPER, DR MANGO) | 330% | ANTICAKING AGENT (INS 551), FLAVOUR | SUGAR, ACIDITY EGULATOR | NATU | AND NATURE IDENTICAL FLAVOURING\nENHANCER (INS 627, | PEPPER), | LAPRIKA EXTRACT (INS 160C).\nSUBSTANCES (SARS\nPROPRIETARYTCOD\nNAMKEEN\nINDIAN SNACKS & SAVOURIES\nNÜTRIFTUNAL INFORMATION* | PER 10g | % DAILY VALUE OF\nRDA^ PER 30g\nENERGY | 514 Kcal | 8 %\nPROTEIN | 7.0 g\nCARBOHYDRATES | 63.3 g\nTOTAL SUGARS | 2.0 g\nADDED SUGARS | 2.0 g | 1%\nTOTAL DIETARY FIBER | 4.0 g\nTOTAL FAT | 25.0 g | 11 %\nSATURATED FAT | 12.0 g | 16 %\nTRANS FAT | <0.1 g | < 1%\nCHOLESTEROL | < 1 mg\nSODIUM | 868 mg | 13 %\n*APPROXIMATE VALUES | GUIDELINE DAILY AMOUNT ACCORDING TO ^RECOMMENOE) | DIETARY ALLOWANCE FOR AVERAGE ADULT PER DAY (2000 KCAL DIET) AS PER FSS. | (LABELLING & DISPLAY).\nSERVING PER PACKAGE*:1 | SERVING SIZE: 30g\nNET WEIGHT: | 25g\nMRP7\n(*INCL. OF ALL TAXES) | 5.00 | UNITSALE PRICE: R 0.20 PER g\nB. NO.: | U2 B34P"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.17,
+ "error": null
+}

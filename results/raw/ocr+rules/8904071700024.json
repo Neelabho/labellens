@@ -1,0 +1,26 @@
+{
+ "nutrition": {
+  "energy_kcal": null,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "_ocr": "netrala | Sodium | Dietary Fibre | Fat | Of which Sugar | Carbohydrate | Protein | Energy | Of which Saturates | Typical Values per 100 g | NUTRITION INFORMATION | 0.2 g | 3.7 g | 16.6 g | 35.6 g | 0.0 g | 55.0 g | 2.9 g | 552 kcals/100 g"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.05,
+ "error": null
+}

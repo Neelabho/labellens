@@ -1,0 +1,33 @@
+{
+ "nutrition": {
+  "energy_kcal": 639.0,
+  "protein_g": 30.0,
+  "carbohydrate_g": 5.8,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 15.7,
+  "saturated_fat_g": 49.0,
+  "trans_fat_g": null,
+  "fiber_g": 2.9,
+  "sodium_mg": null,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 639.0,
+  "protein_g": 30.0,
+  "carbohydrate_g": 5.8,
+  "fiber_g": 2.9,
+  "total_fat_g": 15.7,
+  "saturated_fat_g": 49.0,
+  "cholesterol_mg": 0.0,
+  "_ocr": "• Do not accept or consume if the seal/pack is tampered\nNUTRITIONAL INFORMATION | (Approx. Values)\nNo. of Serves: 11 | Serving Size: 32g (2 Tbsp.)\nPer | Per | %RDA*\nNUTRIENTS | 100g | 32g | Per Serve\nEnergy (kcal) | 639 | 204.5 | 10.2%\nProtein (g) | 30 | 9.6 | 17.8%\nTotal Carbohydrates (g) | 5.8 | -\n18\n- Dietary Fibre (g)5 | 2.9 | 7.2%\n9\n-Total Sugar (g)^ | -\n3 | 1\n0% | • Added Sugar (g) | 0 | 0\nTotal Fat (g) | 15.7 | 23.4%\n-- Saturated Fat (g) | 49 | 10.2%\n7 | 2.2\n0% | -Trans Fat (g) | 0 | 0\nMUFA (g)* | -\n23 | 7.4\nOmega-6 PUFA (g)* | 14 | 4.5\nCholesterol (mg) | 0 | 0.3% | Sodium (mg) | 19 | 6.1 | 0% | Added Salt (mg) | 0\n*Recommended Daily Allowance for Average Adult per day | (based on 2000 kcal Diet). S %RDA values per serving\n\"Contains Naturaly occurring sugar-"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.17,
+ "error": null
+}

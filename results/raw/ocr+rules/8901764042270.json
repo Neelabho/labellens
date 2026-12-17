@@ -1,0 +1,32 @@
+{
+ "nutrition": {
+  "energy_kcal": 42.0,
+  "protein_g": 0.0,
+  "carbohydrate_g": 10.6,
+  "total_sugars_g": 10.4,
+  "added_sugars_g": null,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 0.81,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 42.0,
+  "carbohydrate_g": 10.6,
+  "total_sugars_g": 10.4,
+  "total_fat_g": 0.0,
+  "protein_g": 0.0,
+  "sodium_mg": 0.81,
+  "_ocr": "SenL CANTE\nNUTRITION INFORMATION (APPROXIMATE VALUES)\nSERVING = 200 ml : 3.8 SERVINGS IN THIS PACK\n%RDAH\nPER 100ml | PER SERVE\nENERGY | 42 kcal | 4.2%\nCARBOHYDRATE | 10.6 g\n-TOTAL SUGARS | 10.4 g | *BASED ON 2000 kcal DIET Г | -ADDED SUGARS | 10.4 g | 41.6%\nTOTAL FAT | 0 g | 0%\nPROTEIN | 0 g\nSODIUM | 0.81 mg | 0.1%"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.1,
+ "error": null
+}

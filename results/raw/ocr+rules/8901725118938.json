@@ -1,0 +1,32 @@
+{
+ "nutrition": {
+  "energy_kcal": 546.0,
+  "protein_g": null,
+  "carbohydrate_g": 57.3,
+  "total_sugars_g": 1.7,
+  "added_sugars_g": null,
+  "total_fat_g": null,
+  "saturated_fat_g": 15.5,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": 738.4,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 546.0,
+  "carbohydrate_g": 57.3,
+  "total_sugars_g": 1.7,
+  "saturated_fat_g": 15.5,
+  "trans_fat_g": 0.1,
+  "sodium_mg": 738.4,
+  "_ocr": "CONTAINS SOY | MAT CONTAIN Milk, TitAl\nNUTRITIONAL INFORMATION (Approx. Values)\nPer 100 g | Per Serve# | %RDA\n(20 g) | per serve\nEnergy (kcal) | 546 | 109 | 5.5 | Regn o Hrto | Protein (g) | 5.5 | 1.1\nCarbohydrate (g) | 57.3 | 11.5\n- Total Sugars (g) | 1.7 | 0.3\nLtd. | - Added Sugars (g) | 1.2 | 0.2 | 0.5 | ators Pvt. | Total Fat (g) | 32.8 | 6.6 | 9.8\n- Saturated fat (g) | 15.5 | 3.1 | 14.1\n- Trans fat* (g) | 0.1 | 0.02 | 1.0\nehter | -Cholesterol (mg) | 0.0 | 0.0\nSodium (mg) | 738.4 | 147.7 | 7.4\n*Other than naturally occurring trans fat\n\"TPPROY"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.19,
+ "error": null
+}

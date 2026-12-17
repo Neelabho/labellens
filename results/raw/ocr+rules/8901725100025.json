@@ -1,0 +1,34 @@
+{
+ "nutrition": {
+  "energy_kcal": 48.0,
+  "protein_g": 0.1,
+  "carbohydrate_g": 12.36,
+  "total_sugars_g": 11.64,
+  "added_sugars_g": 8.9,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": 0.72,
+  "sodium_mg": 1.2,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 48.0,
+  "protein_g": 0.1,
+  "carbohydrate_g": 12.36,
+  "total_sugars_g": 11.64,
+  "added_sugars_g": 8.9,
+  "fiber_g": 0.72,
+  "total_fat_g": 0.0,
+  "sodium_mg": 1.2,
+  "_ocr": "NUTRITIONAL INFORMATION | PER | PER SERVE | % RDA PER\n(APPROX. VALUES) | 100 ml | (150ml) | SERVE\nENERGY (kcal) | 48 | 72 | 4\nPROTEIN (g) | 0.1 | 0.15 | -\nCARBOHYDRATE (g) | 12.36 | 18.54\n- TOTAL SUGARS (g) | 11.64 | 17.46\n- NATURAL FRUIT SUGARS (g)) | 2.74 | 4.11\n- ADDED SUGARS (g) | 8.9 | 13.4 | 27\n- DIETARY FIBRE (g) | 0.72 | 1.08\nTOTAL FAT (g) | 0.0 | 0.0 | 0\nSODIUM (mg) | 1.2 | 1.8 | 0.1\n% RDA: PER\nSERVE\nVITAMIN C (mg) | 20.0 | 30.0 | 37.5\nVITAMIN E (mg) | 0.75 | 1.13 | 11.25\nAPPROX. No. OF SERVES PER PACK - 6.7 | $CLAIM BASIS RDA FOR ADULTS, MEN - SEDENTARY WORK, | ICMR 2020"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.3,
+ "error": null
+}

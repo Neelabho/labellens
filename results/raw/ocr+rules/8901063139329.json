@@ -1,0 +1,30 @@
+{
+ "nutrition": {
+  "energy_kcal": 2000.0,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": 37.0,
+  "total_fat_g": null,
+  "saturated_fat_g": 19.9,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": null,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "added_sugars_g": 37.0,
+  "saturated_fat_g": 19.9,
+  "trans_fat_g": 0.0,
+  "energy": 2000.0,
+  "_ocr": "fon purpose oniy\nФЕОЖ\nNUTRITION INFORMATION\nServing Size: Approx. 10g (Approx. 1 Biscuit)\nNo. of Servings per pack-About 5\nAL | Approx. Vallues per 100g / Per Serve (%) RDA | CES, Energy-492kcal/(2, Protein-4.7g, arbohydrate-73.4g,\noof which Total Sugars 37g, Added Sugars-35.2g/17),\nTotal Fat-19.9g/(3), Saturated fatty acids-9.8gl[4), Mono\nunsaturated fatty acids 7.7g, Poly unsaturated fatty acids-2.1g,\nTrans fatty acids-0g/[0] Cholesterol-0.1mg, Sodium-118mg//1).\n(based on 2000 kcal diet) | ^Guideline Daily Amount of an average adult"
+ },
+ "method": "ocr+rules",
+ "seconds": 1.75,
+ "error": null
+}

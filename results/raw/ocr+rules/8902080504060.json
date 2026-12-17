@@ -1,0 +1,30 @@
+{
+ "nutrition": {
+  "energy_kcal": 0.0,
+  "protein_g": 0.0,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": 0.0,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 0.1,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 0.0,
+  "protein_g": 0.0,
+  "added_sugars_g": 0.0,
+  "sodium_mg": 0.1,
+  "_ocr": "NUTRITIONAL INFORMATIONA\nSERVE SIZE: 250 ml; 4 SERVINGS IN THIS PACK\nPER | % RDA\n100 ml| | PER SERVE\nENERGY. | 0 kcal | 0%\nPROTEIN | 0)\nCARBOHYDRATE\nTOTAL SUGARS\nADDED SUGARS | 0%\nTOTAL FAT\nSATURATED FAT\nTRANS FAT\nSODIUM | mg | 0.1%\nCALCIUM | 1mg\nMAGNESIUM | 0.5 mg\n^APPROXIMATE VALUES"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.1,
+ "error": null
+}

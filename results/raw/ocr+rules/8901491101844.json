@@ -1,0 +1,34 @@
+{
+ "nutrition": {
+  "energy_kcal": 555.0,
+  "protein_g": 6.9,
+  "carbohydrate_g": 51.4,
+  "total_sugars_g": 4.1,
+  "added_sugars_g": null,
+  "total_fat_g": 35.7,
+  "saturated_fat_g": 14.1,
+  "trans_fat_g": 0.1,
+  "fiber_g": null,
+  "sodium_mg": 815.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kJ",
+  "energy": 2322.0,
+  "protein_g": 6.9,
+  "carbohydrate_g": 51.4,
+  "total_sugars_g": 4.1,
+  "total_fat_g": 35.7,
+  "saturated_fat_g": 14.1,
+  "trans_fat_g": 0.1,
+  "sodium_mg": 815.0,
+  "_ocr": "LAY'S MAGIC MASALA FLAVOUR 48g\nNUTRITION INFORMATION | Serving size: 24g | Serving per pack : 2\nPer serve 25g | Per 100g\nAverage Quantity\nEnergy | 603.7kj | 2322kj\nProtein | 1.79g | 6.9g\nCarbohydrate | 13.36g | 51.4g\nOf which sugars | 1.07g | 4.1g\nFat, Total | 9.28g | 35.7g\nSaturated Fat | 3.67g | 14,1g\nTrans Fat | 0g | 0.1g\nSodium | 211.9mg | 815mg\nImported by: | TEL: (03) 9793 5373"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.1,
+ "error": null
+}

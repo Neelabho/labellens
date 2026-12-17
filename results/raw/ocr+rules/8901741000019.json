@@ -1,0 +1,35 @@
+{
+ "nutrition": {
+  "energy_kcal": 10.0,
+  "protein_g": 10.0,
+  "carbohydrate_g": 60.0,
+  "total_sugars_g": 1.5,
+  "added_sugars_g": null,
+  "total_fat_g": 21.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": 0.1,
+  "fiber_g": 2.0,
+  "sodium_mg": 1250.0,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 10.0,
+  "total_fat_g": 21.0,
+  "trans_fat_g": 0.1,
+  "cholesterol_mg": 0.0,
+  "sodium_mg": 1250.0,
+  "carbohydrate_g": 60.0,
+  "fiber_g": 2.0,
+  "total_sugars_g": 1.5,
+  "protein_g": 10.0,
+  "_ocr": "Serving per Pack:1 | Nutrition Facty\nCalories: 469 | Panount bor 10neg\nCalories from, St 189\n% DV-\nFat | 21 gm | 32.31 % | Saturated | 9.5 gm | 47.5%\n+ Trans | 0.1 gm\nMUFA | 7 gm\nPUFA | 2 gm\nCholestrol | 0 gm\nSodium | 1250 mg | 52.08%\nCarbohydrate | 60 gm | 20 %\nFibre | 2 gm | 8 %\nSugar | 1.5 gm\nProtein | 10 gm | 20\nIron | 1 mg | 5.56 | %\nVitamin A | 200 IU | 4 %\nCalcium | 80 mg | 8\n• Approximate Values. ** % DV Stand for Percer (Lal\nValues based on 2000 calories die\n*ForActual weight of Product above Nutritional v\nwill be proportcr"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.12,
+ "error": null
+}

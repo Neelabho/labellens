@@ -1,0 +1,31 @@
+{
+ "nutrition": {
+  "energy_kcal": null,
+  "protein_g": 627.0,
+  "carbohydrate_g": null,
+  "total_sugars_g": 3.1,
+  "added_sugars_g": 1.1,
+  "total_fat_g": 24.6,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 160.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "salt_g": 0.4,
+  "protein_g": 627.0,
+  "total_sugars_g": 3.1,
+  "added_sugars_g": 1.1,
+  "total_fat_g": 24.6,
+  "_ocr": "oised Salt, Cheese Powder (0.4%), Milk and Cream Powder | Matodextrin, Milk Solids, Spices and Condiments, Sugar, | Matodextrin, Milk Solids, Spices and Condiments, sugar\ninalogue, Hydrolysed Vegetable Protein, Flavour (Natural and | ature ldentical Flavouring Substances), Acidity Regulators | 262), 30), Dehydrated Tomato Powder, Dehydrated Hero | (Parsley), Flavour Enhancers (627, 631), Yeast Extract).\n*As flavouring agent. | **To know the specific type of oil used and its saturated fat va. | match the symbol 0 or# with the last character of batch num | where 0 denotes Palmolein and # denotes Rice Bran Oil.\nALLERGEN ADVICE: Contains Miik, Soy. | Serve Size - 20g^ | MUTRITIONAL INFORMATIONA | %RDA Per Serve | Nutrients | Eethergy | Per 100 g | 5%\nPrOBIN | 505 kcal\nCaonydrate | 7.1 g\n63.8 g | 0.4%\nTotal Sugars | 3.1 g | 7%\nAdded Sugars | 1.1 g | 9%\nmo Fat | 24.6 g\nAurated Fat™ | 10.1 g?\nOR\n639\nrans Fat"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.14,
+ "error": null
+}

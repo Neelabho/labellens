@@ -1,0 +1,32 @@
+{
+ "nutrition": {
+  "energy_kcal": 109.8,
+  "protein_g": 0.0,
+  "carbohydrate_g": null,
+  "total_sugars_g": 18.4,
+  "added_sugars_g": 18.1,
+  "total_fat_g": 0.0,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 932.1,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 109.8,
+  "protein_g": 0.0,
+  "total_sugars_g": 18.4,
+  "added_sugars_g": 18.1,
+  "total_fat_g": 0.0,
+  "sodium_mg": 932.1,
+  "_ocr": "Nutritienal Information (Approx.)\nServing size: 15 g\nNo. of Servings: 60 (Approx.)\nPer 100 g | % RDA*\npUS8 | approx. | per serve\nEnergy (kcal) | 109.8 | 0.8%\nProtein (g)* | 0.0 | *Recommended Dietary Allowance | of an average adult (2000 kcal) | Carbohydrate (g). | 27.5\nTotal Sugars (g) | 18.4\nAdded Sugars (g) | 18.1 | 5.4%\nTotal Fat (g) | 0.0 | 0.0%\nSodium (mg) | 932.1 | 7.0%"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.18,
+ "error": null
+}

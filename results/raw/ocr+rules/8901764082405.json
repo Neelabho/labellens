@@ -1,0 +1,27 @@
+{
+ "nutrition": {
+  "energy_kcal": null,
+  "protein_g": null,
+  "carbohydrate_g": null,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 1454.0,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "sodium_mg": 1454.0,
+  "_ocr": "INGREDIENTS: TREATED WATER, MINERALS (SALTS OF | OZONIZED\nMAGMESIUM (0.8* mg), CALCIUM (1.2* mg) AND SODIUM (0.1* mgl)) | IS 14543\n*ADDED QUANTITY PER 100 ml\n*S WFG BY SOUTH INDIA BOTTLING Co.PVT.LTD., B163-170,\nTRUIELVELI DIST., TAMILNADU-627352. Lic No. 1001042000001 | SIPCOT INDL. GROWTH CENTRE, NH7, GANGAIKONDAN VILLAGE,\n4 MARKETED BY HINDUSTAN COCA-COLA BEVERAGES PVT. LTD., | см/L-6100089707\nE GURUGRAM-122011, HARYANA | 9 303 8 304, BAANI ADDRESS 1, GOLF CRS RD, SEG-56, | tssai\nFROM MANUFACTURE\" | BEST BEFORE TWELVE MONTHS | Lic. No.\n10012011000620 | CONTACT CONSUMEA RESPONSE COORDINATOR AT: DRY PLACE. KEPTHE. | STORE IN A COOLAND\nC1800208-2653 J indiahelpline@coca-cola.comCONTAINER AWAY | ADORESS: SAME AS MFG BY ADDRESS | FROM DIRECT | -OA DATE OF MANUFACTURE, EXPIRY, | BUY IF CAP/SEAL IS | SUNLIGHT. DO NOT | BACH NO.,USP &, MRP (INCL. OF ALL | NET V | TALES, SEE CAP (NECK/BOTTOM. | FOR BIS CERTIFICATION | BROKEN. | CRUSH THE BOTTLE AFTER USE | WEBSITE www.bis.gov.in | DETAILS SEE"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.53,
+ "error": null
+}

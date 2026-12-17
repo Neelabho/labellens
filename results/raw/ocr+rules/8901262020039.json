@@ -1,0 +1,36 @@
+{
+ "nutrition": {
+  "energy_kcal": 311.0,
+  "protein_g": 20.0,
+  "carbohydrate_g": 1.5,
+  "total_sugars_g": 1.5,
+  "added_sugars_g": 0.0,
+  "total_fat_g": 25.0,
+  "saturated_fat_g": 16.0,
+  "trans_fat_g": 0.0,
+  "fiber_g": null,
+  "sodium_mg": 1220.0,
+  "cholesterol_mg": 67.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 311.0,
+  "total_fat_g": 25.0,
+  "saturated_fat_g": 16.0,
+  "trans_fat_g": 0.0,
+  "cholesterol_mg": 67.0,
+  "carbohydrate_g": 1.5,
+  "total_sugars_g": 1.5,
+  "added_sugars_g": 0.0,
+  "protein_g": 20.0,
+  "sodium_mg": 1220.0,
+  "_ocr": "NUTRITIONAL INFORMATION\n8 servings per container\nServing size | 25 g\nAmount per 100 g* | %RDA**\nEnergy (kcal) | 311 | 4%\nTotal Fat (g) | 25.0 | 9%\nSaturated Fat (g) | 16.0 | 18%\nTrans Fat (g) | 0.0 | 0%\nCholesterol (mg) | 67\nCarbohydrate (g) | 1.5\nTotal Sugars (g) | 1.5\nAdded Sugars(g) | 0.0 | 0%\nProtein (g) | 20.0\nSodium (mg) | 1220 | 15%"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.12,
+ "error": null
+}

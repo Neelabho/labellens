@@ -1,0 +1,30 @@
+{
+ "nutrition": {
+  "energy_kcal": 0.0,
+  "protein_g": null,
+  "carbohydrate_g": 0.0,
+  "total_sugars_g": null,
+  "added_sugars_g": 0.0,
+  "total_fat_g": null,
+  "saturated_fat_g": null,
+  "trans_fat_g": null,
+  "fiber_g": null,
+  "sodium_mg": 8.3,
+  "cholesterol_mg": null
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 0.0,
+  "carbohydrate_g": 0.0,
+  "added_sugars_g": 0.0,
+  "sodium_mg": 8.3,
+  "_ocr": "ETENERS (951,950), PRESERVATIVE (21), CAFFEINE (1U mg/wwye. | NUFRITION INFORMATION (APPROXIMATE VALUES) | COLOUR (150d), | SERVING = 200 ml : 1.5 SERVINGS IN THIS PACK | FLAVOURS (NATURAL\n\"CONTAINS | FLAVORING SUBSTANCES). | PER 100ml | PER SERVE\n0 kcal | 0%\nCAFFEINE\" | ENERGY\nCARBOHYPRATE | 0 g\nCONTAIN | -TOTAL SUGARS | 0 g\n-ADDED SUGARS | 0 g | NON-CALORIC | TOTAL FAT | 0 g\nSWEETENER | PROTEIN | 0 g | 0.8%\nSODIUM | 8.3 mg | *BASED ON 2000 kcal | DRED\nAlic a | TRE OF"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.06,
+ "error": null
+}

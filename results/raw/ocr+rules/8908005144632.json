@@ -1,0 +1,35 @@
+{
+ "nutrition": {
+  "energy_kcal": 437.0,
+  "protein_g": 12.3,
+  "carbohydrate_g": 67.0,
+  "total_sugars_g": null,
+  "added_sugars_g": null,
+  "total_fat_g": 13.3,
+  "saturated_fat_g": 4.9,
+  "trans_fat_g": 0.0,
+  "fiber_g": 9.4,
+  "sodium_mg": 90.6,
+  "cholesterol_mg": 0.0
+ },
+ "basis": "100g",
+ "serving_size_g": null,
+ "ingredients": null,
+ "raw": {
+  "basis": "100g",
+  "energy_unit": "kcal",
+  "energy": 437.0,
+  "protein_g": 12.3,
+  "carbohydrate_g": 67.0,
+  "fiber_g": 9.4,
+  "total_fat_g": 13.3,
+  "saturated_fat_g": 4.9,
+  "trans_fat_g": 0.0,
+  "cholesterol_mg": 0.0,
+  "sodium_mg": 90.6,
+  "_ocr": "Nutritional facts | 40g | approx values | 1080g | XRDA\nNo. of Servings per pack: 10 | serving | per serv.\"\nEnergy (Kcal) | 437 | 175 | 9%\nProtein (g) | 12.3 | 4.9 | 9%\nCarbohydrates (g) | 67.0 | 26.8 | 21% | Sugars* (g) | 6.7 | 2.7 | 5%\nDietary Fibre (g) | 9.4 | 3.8 | 12%\nFat (g) | 13.3 | 5.3 | 8%\nSaturated fat (g) | 4.9 | 2.0 | 9%\nMUFA (g) | 4.8 | 1.9\nPUFA (g) | 3.6 | 1.4\nOmega-3 (ALAt) (g) | 0.6 | 0.2 | 24%\nTransfat (g) | 0 | 0 | 0%\nCholesterol (g) | 0\nSodium (mg) | 90.6 | 36.2 | 2%"
+ },
+ "method": "ocr+rules",
+ "seconds": 0.07,
+ "error": null
+}

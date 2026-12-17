@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LabelLens — read the back of the pack</title>
+  <meta name="description" content="Photograph a packaged-food nutrition table. Local AI reads it and tells you what's high in fat, sugar and salt.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23143d2b'/><circle cx='14' cy='14' r='7' fill='none' stroke='%23d7f26b' stroke-width='3'/><path d='M19 19l6 6' stroke='%23d7f26b' stroke-width='3' stroke-linecap='round'/></svg>">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="/"><span class="logo"></span><b>LabelLens</b></a>
+    <nav>
+      <button class="tab active" data-view="scan">Scan</button>
+      <button class="tab" data-view="bench">Benchmark</button>
+      <a class="tab" href="/docs" target="_blank" rel="noopener">API</a>
+    </nav>
+    <span id="status" class="status">…</span>
+  </header>
+
+  <main>
+    <section id="view-scan" class="view">
+      <div class="intro">
+        <h1>Read the back of the pack.</h1>
+        <p>Snap the nutrition table on any packaged food. A model running on this computer reads it, converts everything to per&nbsp;100&nbsp;g, and shows what's high in fat, sugar and salt.</p>
+      </div>
+
+      <form id="scan-form" class="scanner">
+        <label class="drop" id="drop">
+          <input type="file" id="image" name="image" accept="image/*" capture="environment" required hidden>
+          <img id="preview" alt="" hidden>
+          <span class="drop-hint" id="drop-hint"><b>Drop a label photo</b> or tap to take one</span>
+        </label>
+        <div class="controls">
+          <label class="field">Reader
+            <select id="method" name="method"></select>
+          </label>
+          <label class="check"><input type="checkbox" id="drink" name="drink"> It's a drink (per 100 ml)</label>
+          <label class="field small">Ingredients photo <span class="muted">(optional, for allergens)</span>
+            <input type="file" id="ingredients" name="ingredients" accept="image/*">
+          </label>
+          <button type="submit" id="go">Read label</button>
+          <p class="examples">No pack handy? Try a sample:
+            <button type="button" data-sample="8901719117183">biscuits</button>
+            <button type="button" data-sample="8901491101844">chips (kJ only)</button>
+            <button type="button" data-sample="8904071700024">rotated photo</button>
+          </p>
+        </div>
+      </form>
+
+      <div id="out" class="out" hidden>
+        <div class="lights" id="lights"></div>
+        <div class="grid">
+          <article class="card">
+            <h2>Per 100 <span id="unit">g</span></h2>
+            <table id="facts"></table>
+            <p class="meta" id="meta"></p>
+          </article>
+          <article class="card">
+            <h2>Checks</h2>
+            <ul id="warnings" class="warnings"></ul>
+            <div id="flags"></div>
+          </article>
+        </div>
+      </div>
+      <p class="note">Traffic lights use the UK FSA front-of-pack thresholds (India's FSSAI hasn't finalised one). Always check the pack: models misread labels, and the consistency checks exist to catch that.</p>
+    </section>
+
+    <section id="view-bench" class="view" hidden>
+      <div class="intro">
+        <h1>How well do local models read Indian labels?</h1>
+        <p>60 nutrition-table photos of Indian-barcode products from Open Food Facts, each transcribed by hand from the photo. A field counts as correct within ±2% (or ±0.15 g, ±2 kcal, ±5 mg).</p>
+      </div>
+      <div id="bench" class="card"></div>
+      <div id="off" class="card callout"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>
